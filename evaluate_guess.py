@@ -11,15 +11,15 @@ points = {1 : 600,
 max_attempts = 3
 
 def play_game(correct_language):
-    """
-    Play game and get three tries to win.
-    Args:
-        correct_language: the language randomly generated. 
-        guess: user input guess
-    Returns:
-        points_scored: points you have scored.
-        0: if you lose the game you get 0 points.
-    """
+"""
+Play game and get three tries to win.
+Args:
+    correct_language: the language randomly generated. 
+    guess: user input guess
+Returns:
+    points_scored: points you have scored.
+    0: if you lose the game you get 0 points.
+"""
     for attempt in range (1, max_attempts + 1):
         guess = input("This language is: ")
         guess.strip().lower()
