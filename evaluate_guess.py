@@ -2,15 +2,14 @@
 # Evaluating guesses and getting a game score
 
 
-# This will end up being pulled from random 
-# in dictionary of languages (covered in Daija's file)
-correct_language = "French"
+from language_hints import correct_language
+
 points = {1 : 600,
           2 : 400,
           3 : 200}
 max_attempts = 3
 
-def play_game(correct_language):
+def play_game(correct_language, aliases):
 """
 Play game and get three tries to win.
 Args:
@@ -22,8 +21,7 @@ Returns:
 """
     for attempt in range (1, max_attempts + 1):
         guess = input("This language is: ")
-        guess.strip().lower()
-        if guess == correct_language.lower():
+        if guess == correct_language:
             points_scored = points[attempt]
             # idealistically this data would 
             # be stored in your user stats 
