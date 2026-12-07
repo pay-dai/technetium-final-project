@@ -24,7 +24,7 @@ def play_game(correct_language, aliases):
         
     for attempt in range (1, max_attempts + 1):
         guess = input("This language is: ")
-        if guess in accepted_names:
+        if guess.lower() in accepted_names:
             points_scored = points[attempt]
             # idealistically this data would 
             # be stored in your user stats 
