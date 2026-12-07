@@ -1,0 +1,1691 @@
+[
+    {
+        "language": "Afrikaans",
+        "aliases": [
+            "Afrikaans"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 15–20 million people.",
+            "location": "This language is primarily spoken in South Africa and Namibia.",
+            "history": "This language developed from Dutch varieties brought to the Cape in the seventeenth century."
+        }
+    },
+    {
+        "language": "Albanian",
+        "aliases": [
+            "Albanian"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 7–8 million people.",
+            "location": "This language is primarily spoken in Albania and Kosovo.",
+            "history": "This language’s earliest known written sentence dates to 1462."
+        }
+    },
+    {
+        "language": "Armenian",
+        "aliases": [
+            "Armenian"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 5–7 million people.",
+            "location": "This language is primarily spoken in Armenia.",
+            "history": "This language’s distinctive alphabet was created in the fifth century by Mesrop Mashtots."
+        }
+    },
+    {
+        "language": "Assamese",
+        "aliases": [
+            "Assamese"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 15–20 million people.",
+            "location": "This language is primarily spoken in Assam in northeastern India.",
+            "history": "Medieval devotional literature flourished under the influence of Sankardev."
+        }
+    },
+    {
+        "language": "Belarusian",
+        "aliases": [
+            "Belarusian"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 3–7 million people.",
+            "location": "This language is primarily spoken in Belarus.",
+            "history": "This language’s modern literary revival gained momentum in the nineteenth century."
+        }
+    },
+    {
+        "language": "Bengali / Bangla",
+        "aliases": [
+            "Bengali",
+            "Bangla",
+            "Bengali / Bangla"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 250–300 million people.",
+            "location": "This language is primarily spoken in Bangladesh and India.",
+            "history": "A language rights movement in 1952 inspired International Mother Language Day."
+        }
+    },
+    {
+        "language": "Bhojpuri",
+        "aliases": [
+            "Bhojpuri"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 50–60 million people.",
+            "location": "This language is primarily spoken in northern India and Nepal, with diaspora communities including Fiji.",
+            "history": "Indentured laborers carried it across the Indian Ocean and to the Caribbean in the nineteenth century."
+        }
+    },
+    {
+        "language": "Bosnian",
+        "aliases": [
+            "Bosnian"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 2–3 million people.",
+            "location": "This language is primarily spoken in Bosnia and Herzegovina.",
+            "history": "Centuries of Ottoman rule introduced many Turkish loanwords."
+        }
+    },
+    {
+        "language": "Bulgarian",
+        "aliases": [
+            "Bulgarian"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 7–9 million people.",
+            "location": "This language is primarily spoken in Bulgaria.",
+            "history": "Medieval literary schools helped spread Cyrillic writing among Slavic peoples."
+        }
+    },
+    {
+        "language": "Catalan",
+        "aliases": [
+            "Catalan"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 9–10 million people.",
+            "location": "This language is primarily spoken in Andorra and Spain.",
+            "history": "This language flourished as a literary and administrative language of the medieval Crown of Aragon."
+        }
+    },
+    {
+        "language": "Chavacano",
+        "aliases": [
+            "Chavacano"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 600,000–1 million people.",
+            "location": "This language is primarily spoken in the Philippines.",
+            "history": "This language emerged from contact with Spanish during the colonial period."
+        }
+    },
+    {
+        "language": "Croatian",
+        "aliases": [
+            "Croatian"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 5–7 million people.",
+            "location": "This language is primarily spoken in Croatia and Bosnia and Herzegovina.",
+            "history": "A nineteenth-century national revival helped shape its modern literary standard."
+        }
+    },
+    {
+        "language": "Czech",
+        "aliases": [
+            "Czech"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 10–13 million people.",
+            "location": "This language is primarily spoken in the Czech Republic.",
+            "history": "Jan Hus is traditionally associated with early fifteenth-century spelling reforms."
+        }
+    },
+    {
+        "language": "Danish",
+        "aliases": [
+            "Danish"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 5–6 million people.",
+            "location": "This language is primarily spoken in Denmark.",
+            "history": "This language’s written form developed from Old Norse during the Middle Ages."
+        }
+    },
+    {
+        "language": "Dogri",
+        "aliases": [
+            "Dogri"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 2–3 million people.",
+            "location": "This language is primarily spoken in the Jammu region of India.",
+            "history": "This language was added to India's Eighth Schedule in 2003."
+        }
+    },
+    {
+        "language": "Dutch",
+        "aliases": [
+            "Dutch"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 25–30 million people.",
+            "location": "This language is primarily spoken in the Netherlands, Belgium, and Suriname.",
+            "history": "Settlers carried it to the Cape in the seventeenth century, where a related language developed."
+        }
+    },
+    {
+        "language": "English",
+        "aliases": [
+            "English"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 1.4–1.6 billion people.",
+            "location": "This language is primarily spoken in the United Kingdom, the United States, Australia, Canada, Nigeria, and South Africa.",
+            "history": "The Norman conquest of 1066 introduced extensive French vocabulary."
+        }
+    },
+    {
+        "language": "French",
+        "aliases": [
+            "French"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 300–350 million people.",
+            "location": "This language is primarily spoken in France, Canada, Congo, Switzerland, and Senegal.",
+            "history": "The Académie française was founded in 1635 to regulate its usage."
+        }
+    },
+    {
+        "language": "Galician",
+        "aliases": [
+            "Galician"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 2–3 million people.",
+            "location": "This language is primarily spoken in Galicia in northwestern Spain.",
+            "history": "This language shared a medieval literary tradition with Portuguese before the two standards diverged."
+        }
+    },
+    {
+        "language": "German",
+        "aliases": [
+            "German"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 120–140 million people.",
+            "location": "This language is primarily spoken in Germany, Austria, Switzerland, Belgium, Liechtenstein, and Luxembourg.",
+            "history": "Martin Luther's sixteenth-century Bible translation helped shape its written standard."
+        }
+    },
+    {
+        "language": "Greek",
+        "aliases": [
+            "Greek"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 12–14 million people.",
+            "location": "This language is primarily spoken in Greece and Cyprus.",
+            "history": "This language’s earliest surviving written records use Linear B from the Bronze Age."
+        }
+    },
+    {
+        "language": "Gujarati",
+        "aliases": [
+            "Gujarati"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 55–65 million people.",
+            "location": "This language is primarily spoken in Gujarat in western India.",
+            "history": "Mahatma Gandhi wrote his autobiography in this language."
+        }
+    },
+    {
+        "language": "Hindi",
+        "aliases": [
+            "Hindi"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 600–650 million people.",
+            "location": "This language is primarily spoken in India, with a related variety used in Fiji.",
+            "history": "This language’s modern standard developed from the Khari Boli variety of northern India."
+        }
+    },
+    {
+        "language": "Icelandic",
+        "aliases": [
+            "Icelandic"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 300,000–400,000 people.",
+            "location": "This language is primarily spoken in Iceland.",
+            "history": "Medieval sagas preserved much of its early literary heritage."
+        }
+    },
+    {
+        "language": "Irish",
+        "aliases": [
+            "Irish",
+            "Gaeilge"
+        ],
+        "hints": {
+            "speaker_count": "Approximately 1–2 million people report some ability to speak this language.",
+            "location": "This language is primarily spoken in Ireland.",
+            "history": "This language’s earliest inscriptions used the Ogham alphabet."
+        }
+    },
+    {
+        "language": "Italian",
+        "aliases": [
+            "Italian"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 65–85 million people.",
+            "location": "This language is primarily spoken in Italy, Switzerland, San Marino, and Vatican City.",
+            "history": "Dante's medieval works helped establish the prestige of the Tuscan literary variety."
+        }
+    },
+    {
+        "language": "Kashmiri",
+        "aliases": [
+            "Kashmiri"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 7–8 million people.",
+            "location": "This language is primarily spoken in the Kashmir region of India.",
+            "history": "The fourteenth-century mystic Lal Ded composed influential verses in it."
+        }
+    },
+    {
+        "language": "Konkani",
+        "aliases": [
+            "Konkani"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 2–3 million people.",
+            "location": "This language is primarily spoken in Goa in western India.",
+            "history": "A printed grammar was produced by the Jesuit Thomas Stephens in the early seventeenth century."
+        }
+    },
+    {
+        "language": "Kurdish",
+        "aliases": [
+            "Kurdish"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 25–40 million people.",
+            "location": "This language is primarily spoken in Iraq, Turkey, Iran, and Syria.",
+            "history": "The poet Ahmad Khani completed the epic Mem and Zin in the seventeenth century."
+        }
+    },
+    {
+        "language": "Latvian",
+        "aliases": [
+            "Latvian"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 1.5–2 million people.",
+            "location": "This language is primarily spoken in Latvia.",
+            "history": "A major national literary revival occurred in the nineteenth century."
+        }
+    },
+    {
+        "language": "Lithuanian",
+        "aliases": [
+            "Lithuanian"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 2.5–3.5 million people.",
+            "location": "This language is primarily spoken in Lithuania.",
+            "history": "This language’s first printed book appeared in 1547."
+        }
+    },
+    {
+        "language": "Luxembourgish",
+        "aliases": [
+            "Luxembourgish"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 300,000–600,000 people.",
+            "location": "This language is primarily spoken in Luxembourg.",
+            "history": "This language was designated the national language of its principal country in 1984."
+        }
+    },
+    {
+        "language": "Macedonian",
+        "aliases": [
+            "Macedonian"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 1.5–2.5 million people.",
+            "location": "This language is primarily spoken in North Macedonia.",
+            "history": "This language’s modern literary standard was codified in 1945."
+        }
+    },
+    {
+        "language": "Maithili",
+        "aliases": [
+            "Maithili"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 30–35 million people.",
+            "location": "This language is primarily spoken in India and Nepal.",
+            "history": "The medieval poet Vidyapati wrote influential songs in this language."
+        }
+    },
+    {
+        "language": "Marathi",
+        "aliases": [
+            "Marathi"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 85–100 million people.",
+            "location": "This language is primarily spoken in Maharashtra in western India.",
+            "history": "The thirteenth-century work Dnyaneshwari is a landmark of its literature."
+        }
+    },
+    {
+        "language": "Montenegrin",
+        "aliases": [
+            "Montenegrin"
+        ],
+        "hints": {
+            "speaker_count": "Approximately 200,000–300,000 people identify this language as their mother tongue.",
+            "location": "This language is primarily spoken in Montenegro.",
+            "history": "This language became the official language of its principal country under the 2007 constitution."
+        }
+    },
+    {
+        "language": "Nepali",
+        "aliases": [
+            "Nepali"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 20–30 million people.",
+            "location": "This language is primarily spoken in Nepal and India.",
+            "history": "This language’s spread accompanied the expansion of the Gorkha kingdom in the eighteenth century."
+        }
+    },
+    {
+        "language": "Norwegian",
+        "aliases": [
+            "Norwegian"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 5–6 million people.",
+            "location": "This language is primarily spoken in Norway.",
+            "history": "Ivar Aasen developed a written standard from rural dialects in the nineteenth century."
+        }
+    },
+    {
+        "language": "Odia / Oriya",
+        "aliases": [
+            "Odia",
+            "Oriya",
+            "Odia / Oriya"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 35–45 million people.",
+            "location": "This language is primarily spoken in Odisha in eastern India.",
+            "history": "This language received classical-language status in India in 2014."
+        }
+    },
+    {
+        "language": "Ossetian",
+        "aliases": [
+            "Ossetian"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 500,000–700,000 people.",
+            "location": "This language is primarily spoken in North Ossetia and South Ossetia.",
+            "history": "This language descends from the Iranian language spoken by the medieval Alans."
+        }
+    },
+    {
+        "language": "Pashto",
+        "aliases": [
+            "Pashto"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 45–65 million people.",
+            "location": "This language is primarily spoken in Afghanistan and Pakistan.",
+            "history": "The seventeenth-century poet Khushal Khan Khattak wrote celebrated works in it."
+        }
+    },
+    {
+        "language": "Persian / Dari / Tajik",
+        "aliases": [
+            "Persian",
+            "Dari",
+            "Tajik",
+            "Persian / Dari / Tajik"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 100–130 million people across its main varieties.",
+            "location": "This language is primarily spoken in Iran, Afghanistan, and Tajikistan.",
+            "history": "The poet Ferdowsi completed the Shahnameh around 1010."
+        }
+    },
+    {
+        "language": "Polish",
+        "aliases": [
+            "Polish"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 40–45 million people.",
+            "location": "This language is primarily spoken in Poland.",
+            "history": "This language’s written literature expanded during the Renaissance, notably through Jan Kochanowski."
+        }
+    },
+    {
+        "language": "Portuguese",
+        "aliases": [
+            "Portuguese"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 250–270 million people.",
+            "location": "This language is primarily spoken in Brazil, Portugal, Angola, Mozambique, and Timor-Leste.",
+            "history": "Maritime expansion from Iberia spread it across continents beginning in the fifteenth century."
+        }
+    },
+    {
+        "language": "Punjabi",
+        "aliases": [
+            "Punjabi"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 120–150 million people.",
+            "location": "This language is primarily spoken in India and Pakistan.",
+            "history": "The Gurmukhi writing tradition was developed and promoted by early Sikh gurus."
+        }
+    },
+    {
+        "language": "Romanian / Moldovan",
+        "aliases": [
+            "Romanian",
+            "Moldovan",
+            "Romanian / Moldovan"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 24–28 million people.",
+            "location": "This language is primarily spoken in Romania and Moldova.",
+            "history": "This language developed from Latin spoken in southeastern Europe under Roman rule."
+        }
+    },
+    {
+        "language": "Romansh",
+        "aliases": [
+            "Romansh"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 40,000–60,000 people.",
+            "location": "This language is primarily spoken in Switzerland.",
+            "history": "This language was recognized as a Swiss national language in 1938."
+        }
+    },
+    {
+        "language": "Russian",
+        "aliases": [
+            "Russian"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 250–260 million people.",
+            "location": "This language is primarily spoken in Russia, Belarus, Kazakhstan, and Kyrgyzstan.",
+            "history": "Peter the Great introduced a civil-script reform in the early eighteenth century."
+        }
+    },
+    {
+        "language": "Sanskrit",
+        "aliases": [
+            "Sanskrit"
+        ],
+        "hints": {
+            "speaker_count": "Tens of thousands of people report this language as their mother tongue, and many more study it.",
+            "location": "This language is primarily spoken in India.",
+            "history": "The ancient grammarian Panini described its structure in a highly systematic treatise."
+        }
+    },
+    {
+        "language": "Santali",
+        "aliases": [
+            "Santali"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 7–8 million people.",
+            "location": "This language is primarily spoken in India, Bangladesh, and Nepal.",
+            "history": "Raghunath Murmu developed the Ol Chiki alphabet in the twentieth century."
+        }
+    },
+    {
+        "language": "Serbian",
+        "aliases": [
+            "Serbian"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 8–12 million people.",
+            "location": "This language is primarily spoken in Serbia and Bosnia and Herzegovina.",
+            "history": "Vuk Karadzic reformed its written standard in the nineteenth century."
+        }
+    },
+    {
+        "language": "Sindhi",
+        "aliases": [
+            "Sindhi"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 30–35 million people.",
+            "location": "This language is primarily spoken in Pakistan and India.",
+            "history": "British colonial administrators standardized a Perso-Arabic alphabet for it in 1853."
+        }
+    },
+    {
+        "language": "Sinhala",
+        "aliases": [
+            "Sinhala"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 16–18 million people.",
+            "location": "This language is primarily spoken in Sri Lanka.",
+            "history": "The ancient Brahmi inscriptions of Sri Lanka document an early stage of its development."
+        }
+    },
+    {
+        "language": "Slovak",
+        "aliases": [
+            "Slovak"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 5–6 million people.",
+            "location": "This language is primarily spoken in Slovakia.",
+            "history": "Ludovit Stur codified an influential literary standard in the 1840s."
+        }
+    },
+    {
+        "language": "Slovenian",
+        "aliases": [
+            "Slovenian"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 2–2.5 million people.",
+            "location": "This language is primarily spoken in Slovenia.",
+            "history": "The Freising manuscripts preserve early written examples from around the year 1000."
+        }
+    },
+    {
+        "language": "Spanish",
+        "aliases": [
+            "Spanish"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 550–600 million people.",
+            "location": "This language is primarily spoken in Spain, Mexico, Argentina, Colombia, and Equatorial Guinea.",
+            "history": "Colonization spread it across much of the Americas beginning in the late fifteenth century."
+        }
+    },
+    {
+        "language": "Swedish",
+        "aliases": [
+            "Swedish"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 10–13 million people.",
+            "location": "This language is primarily spoken in Sweden and Finland.",
+            "history": "A Bible translation published in 1541 helped standardize its written form."
+        }
+    },
+    {
+        "language": "Ukrainian",
+        "aliases": [
+            "Ukrainian"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 30–40 million people.",
+            "location": "This language is primarily spoken in Ukraine.",
+            "history": "The nineteenth-century poet Taras Shevchenko helped shape its modern literature."
+        }
+    },
+    {
+        "language": "Urdu",
+        "aliases": [
+            "Urdu"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 230–250 million people.",
+            "location": "This language is primarily spoken in Pakistan and India.",
+            "history": "This language developed through contact among languages in northern India and became prominent in Mughal-era literary culture."
+        }
+    },
+    {
+        "language": "Welsh",
+        "aliases": [
+            "Welsh",
+            "Cymraeg"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 500,000–900,000 people.",
+            "location": "This language is primarily spoken in Wales in the United Kingdom.",
+            "history": "A Bible translation published in 1588 helped preserve its literary tradition."
+        }
+    },
+    {
+        "language": "Amharic",
+        "aliases": [
+            "Amharic"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 50–60 million people.",
+            "location": "This language is primarily spoken in Ethiopia.",
+            "history": "This language became an important language of the Ethiopian imperial court during the medieval period."
+        }
+    },
+    {
+        "language": "Arabic",
+        "aliases": [
+            "Arabic"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 350–400 million people across its varieties.",
+            "location": "This language is primarily spoken in Egypt, Saudi Arabia, the United Arab Emirates, and Palestine.",
+            "history": "The spread of Islam from the seventh century expanded its geographical reach."
+        }
+    },
+    {
+        "language": "Berber / Tamazight",
+        "aliases": [
+            "Berber",
+            "Tamazight",
+            "Berber / Tamazight"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 25–40 million people across its varieties.",
+            "location": "This language is primarily spoken in Morocco and Algeria.",
+            "history": "Ancient Libyco-Berber inscriptions attest to early writing traditions in North Africa."
+        }
+    },
+    {
+        "language": "Hausa",
+        "aliases": [
+            "Hausa"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 80–100 million people.",
+            "location": "This language is primarily spoken in Nigeria and Niger.",
+            "history": "This language spread as a commercial language through historic West African trade networks."
+        }
+    },
+    {
+        "language": "Hebrew",
+        "aliases": [
+            "Hebrew"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 9–10 million people.",
+            "location": "This language is primarily spoken in Israel.",
+            "history": "This language was revived as an everyday spoken language in the late nineteenth and early twentieth centuries."
+        }
+    },
+    {
+        "language": "Maltese",
+        "aliases": [
+            "Maltese"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 500,000–600,000 people.",
+            "location": "This language is primarily spoken in Malta.",
+            "history": "This language developed from medieval Siculo-Arabic and later absorbed extensive Italian vocabulary."
+        }
+    },
+    {
+        "language": "Oromo",
+        "aliases": [
+            "Oromo"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 35–45 million people.",
+            "location": "This language is primarily spoken in Ethiopia and Kenya.",
+            "history": "A Latin-based official writing system was adopted in the early 1990s."
+        }
+    },
+    {
+        "language": "Somali",
+        "aliases": [
+            "Somali"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 20–25 million people.",
+            "location": "This language is primarily spoken in Somalia, Djibouti, and Ethiopia.",
+            "history": "A standard Latin alphabet was officially adopted in 1972."
+        }
+    },
+    {
+        "language": "Tigrinya",
+        "aliases": [
+            "Tigrinya"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 8–10 million people.",
+            "location": "This language is primarily spoken in Eritrea and Ethiopia.",
+            "history": "This language’s written tradition uses a script inherited from ancient Ge'ez."
+        }
+    },
+    {
+        "language": "Chewa / Nyanja",
+        "aliases": [
+            "Chewa",
+            "Nyanja",
+            "Chewa / Nyanja"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 15–20 million people.",
+            "location": "This language is primarily spoken in Malawi, Zambia, and Zimbabwe.",
+            "history": "This language spread through the region associated with the historical Maravi confederacy."
+        }
+    },
+    {
+        "language": "Chibarwe",
+        "aliases": [
+            "Chibarwe"
+        ],
+        "hints": {
+            "speaker_count": "A few thousand people in Zimbabwe have reported this language as their mother tongue.",
+            "location": "This language is primarily spoken in Zimbabwe.",
+            "history": "This language was explicitly recognized in Zimbabwe's 2013 constitution."
+        }
+    },
+    {
+        "language": "Fulani / Fula",
+        "aliases": [
+            "Fulani",
+            "Fula",
+            "Fulfulde",
+            "Pulaar",
+            "Fulani / Fula"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 30–40 million people across its varieties.",
+            "location": "This language is primarily spoken in Senegal, Guinea, and Mali.",
+            "history": "Pastoral migrations and historical West African states helped spread it across the Sahel."
+        }
+    },
+    {
+        "language": "Kinyarwanda",
+        "aliases": [
+            "Kinyarwanda"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 12–15 million people.",
+            "location": "This language is primarily spoken in Rwanda.",
+            "history": "This language served as the language of the precolonial kingdom centered in present-day Rwanda."
+        }
+    },
+    {
+        "language": "Kirundi",
+        "aliases": [
+            "Kirundi"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 10–13 million people.",
+            "location": "This language is primarily spoken in Burundi.",
+            "history": "This language was the language of the precolonial kingdom centered in present-day Burundi."
+        }
+    },
+    {
+        "language": "Lingala",
+        "aliases": [
+            "Lingala"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 30–40 million people.",
+            "location": "This language is primarily spoken in the Democratic Republic of the Congo and the Republic of the Congo.",
+            "history": "This language expanded along the Congo River as a trade and military contact language during colonial rule."
+        }
+    },
+    {
+        "language": "Luganda",
+        "aliases": [
+            "Luganda",
+            "Ganda"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 7–10 million people.",
+            "location": "This language is primarily spoken in Uganda.",
+            "history": "This language was historically the language of the Buganda kingdom."
+        }
+    },
+    {
+        "language": "Malagasy",
+        "aliases": [
+            "Malagasy"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 25–30 million people.",
+            "location": "This language is primarily spoken in Madagascar.",
+            "history": "This language’s ancestors reached Madagascar through Austronesian settlement from Southeast Asia."
+        }
+    },
+    {
+        "language": "Ndebele",
+        "aliases": [
+            "Ndebele"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 3–5 million people across northern and southern varieties.",
+            "location": "This language is primarily spoken in South Africa and Zimbabwe.",
+            "history": "Nineteenth-century migrations associated with Mzilikazi established its northern variety in Zimbabwe."
+        }
+    },
+    {
+        "language": "Ndau",
+        "aliases": [
+            "Ndau"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 1–2 million people.",
+            "location": "This language is primarily spoken in Zimbabwe and Mozambique.",
+            "history": "This language gained separate constitutional recognition in Zimbabwe in 2013."
+        }
+    },
+    {
+        "language": "Northern Sotho / Sepedi",
+        "aliases": [
+            "Northern Sotho",
+            "Sepedi",
+            "Sesotho sa Leboa",
+            "Northern Sotho / Sepedi"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 4–6 million people as a first language.",
+            "location": "This language is primarily spoken in South Africa.",
+            "history": "This language was recognized as an official language of South Africa in 1994."
+        }
+    },
+    {
+        "language": "Sango",
+        "aliases": [
+            "Sango"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 4–6 million people.",
+            "location": "This language is primarily spoken in the Central African Republic.",
+            "history": "This language developed as a contact language along the Ubangi River during the colonial era."
+        }
+    },
+    {
+        "language": "Sena",
+        "aliases": [
+            "Sena"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 1–3 million people.",
+            "location": "This language is primarily spoken in Zimbabwe, Mozambique, and Malawi.",
+            "history": "Communities using it developed along historic Zambezi River trade routes."
+        }
+    },
+    {
+        "language": "Shona",
+        "aliases": [
+            "Shona"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 12–16 million people.",
+            "location": "This language is primarily spoken in Zimbabwe.",
+            "history": "A 1931 linguistic report helped establish a unified written standard from related varieties."
+        }
+    },
+    {
+        "language": "Southern Sotho",
+        "aliases": [
+            "Southern Sotho",
+            "Sesotho",
+            "Sotho"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 5–7 million people.",
+            "location": "This language is primarily spoken in Lesotho and South Africa.",
+            "history": "This language was historically associated with the kingdom established by Moshoeshoe I in the nineteenth century."
+        }
+    },
+    {
+        "language": "Swahili / Kiswahili",
+        "aliases": [
+            "Swahili",
+            "Kiswahili",
+            "Swahili / Kiswahili"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by around 5 to 15 million people as a first language, with many more speaking it as a second language.",
+            "location": "This language is primarily spoken in Tanzania, Kenya, Uganda, the Democratic Republic of the Congo, and Rwanda.",
+            "history": "This language developed through centuries of East African coastal trade and contact with Arabic-speaking merchants."
+        }
+    },
+    {
+        "language": "Swati / Swazi",
+        "aliases": [
+            "Swati",
+            "Swazi",
+            "Swati / Swazi"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 2–3 million people.",
+            "location": "This language is primarily spoken in Eswatini and South Africa.",
+            "history": "This language was historically associated with the monarchy consolidated under King Mswati II in the nineteenth century."
+        }
+    },
+    {
+        "language": "Tonga",
+        "aliases": [
+            "Tonga"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 1–2 million people.",
+            "location": "This language is primarily spoken in Zambia and Zimbabwe.",
+            "history": "The construction of the Kariba Dam in the 1950s displaced many of its speakers."
+        }
+    },
+    {
+        "language": "Tshiluba",
+        "aliases": [
+            "Tshiluba",
+            "Luba-Kasai",
+            "Ciluba"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 6–8 million people.",
+            "location": "This language is primarily spoken in the Democratic Republic of the Congo.",
+            "history": "This language became one of the major languages used in the Kasai region during the colonial period."
+        }
+    },
+    {
+        "language": "Tsonga",
+        "aliases": [
+            "Tsonga",
+            "itsonga",
+            "XiTsonga"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 5–8 million people.",
+            "location": "This language is primarily spoken in South Africa, Zimbabwe, and Mozambique.",
+            "history": "Missionaries helped develop a written standard in the nineteenth century."
+        }
+    },
+    {
+        "language": "Tswana",
+        "aliases": [
+            "Tswana"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 5–8 million people.",
+            "location": "This language is primarily spoken in Botswana, South Africa, and Zimbabwe.",
+            "history": "Robert Moffat completed a Bible translation in this language in 1857."
+        }
+    },
+    {
+        "language": "Venda",
+        "aliases": [
+            "Venda"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 1–2 million people.",
+            "location": "This language is primarily spoken in South Africa and Zimbabwe.",
+            "history": "This language became one of South Africa's official languages in 1994."
+        }
+    },
+    {
+        "language": "Wolof",
+        "aliases": [
+            "Wolof"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 10–12 million people.",
+            "location": "This language is primarily spoken in Senegal.",
+            "history": "This language was historically associated with the kingdoms of Jolof and Cayor."
+        }
+    },
+    {
+        "language": "Xhosa",
+        "aliases": [
+            "Xhosa"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 8–10 million people as a first language.",
+            "location": "This language is primarily spoken in South Africa.",
+            "history": "The first printed texts appeared through nineteenth-century missionary activity."
+        }
+    },
+    {
+        "language": "Yoruba",
+        "aliases": [
+            "Yoruba"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 40–50 million people.",
+            "location": "This language is primarily spoken in Nigeria and Benin.",
+            "history": "Samuel Ajayi Crowther helped develop its written standard in the nineteenth century."
+        }
+    },
+    {
+        "language": "Zulu",
+        "aliases": [
+            "Zulu"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 12–15 million people as a first language.",
+            "location": "This language is primarily spoken in South Africa.",
+            "history": "The kingdom established by Shaka in the early nineteenth century helped consolidate its prominence."
+        }
+    },
+    {
+        "language": "Fijian",
+        "aliases": [
+            "Fijian"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 400,000–600,000 people.",
+            "location": "This language is primarily spoken in Fiji.",
+            "history": "Nineteenth-century missionaries developed a written standard based on the Bau variety."
+        }
+    },
+    {
+        "language": "Filipino / Tagalog",
+        "aliases": [
+            "Filipino",
+            "Tagalog",
+            "Filipino / Tagalog"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 80–100 million people, including second-language speakers.",
+            "location": "This language is primarily spoken in the Philippines.",
+            "history": "In 1937 its principal source variety was selected as the basis of a national language."
+        }
+    },
+    {
+        "language": "Hiri Motu",
+        "aliases": [
+            "Hiri Motu"
+        ],
+        "hints": {
+            "speaker_count": "Older estimates suggest that approximately 100,000–200,000 people speak this language.",
+            "location": "This language is primarily spoken in Papua New Guinea.",
+            "history": "A simplified contact variety spread through colonial police forces and coastal trade."
+        }
+    },
+    {
+        "language": "Indonesian",
+        "aliases": [
+            "Indonesian"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 180–200 million people.",
+            "location": "This language is primarily spoken in Indonesia.",
+            "history": "The Youth Pledge of 1928 proclaimed it a unifying national language."
+        }
+    },
+    {
+        "language": "Malay",
+        "aliases": [
+            "Malay"
+        ],
+        "hints": {
+            "speaker_count": "Approximately 50–80 million people speak this language, excluding speakers counted under the separate Indonesian standard, although estimates vary.",
+            "location": "This language is primarily spoken in Malaysia, Singapore, and Brunei.",
+            "history": "This language was a major trading language of the historic Malacca Sultanate."
+        }
+    },
+    {
+        "language": "Māori",
+        "aliases": [
+            "Māori",
+            "Maori"
+        ],
+        "hints": {
+            "speaker_count": "Approximately 150,000–200,000 people report being able to hold a conversation in this language.",
+            "location": "This language is primarily spoken in New Zealand.",
+            "history": "A revitalization movement established language-immersion preschools in the 1980s."
+        }
+    },
+    {
+        "language": "Marshallese",
+        "aliases": [
+            "Marshallese"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 50,000–60,000 people.",
+            "location": "This language is primarily spoken in the Marshall Islands.",
+            "history": "Christian missionaries developed its written tradition during the nineteenth century."
+        }
+    },
+    {
+        "language": "Nauruan",
+        "aliases": [
+            "Nauruan"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 6,000–10,000 people.",
+            "location": "This language is primarily spoken in Nauru.",
+            "history": "A written orthography was developed during the colonial era."
+        }
+    },
+    {
+        "language": "Palauan",
+        "aliases": [
+            "Palauan"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 15,000–20,000 people.",
+            "location": "This language is primarily spoken in Palau.",
+            "history": "This language absorbed Japanese loanwords during Japanese administration in the twentieth century."
+        }
+    },
+    {
+        "language": "Samoan",
+        "aliases": [
+            "Samoan"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 400,000–600,000 people.",
+            "location": "This language is primarily spoken in Samoa and American Samoa.",
+            "history": "A written form was developed by missionaries beginning in the 1830s."
+        }
+    },
+    {
+        "language": "Tetum",
+        "aliases": [
+            "Tetum"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 500,000–800,000 people.",
+            "location": "This language is primarily spoken in Timor-Leste.",
+            "history": "This language absorbed Portuguese vocabulary during centuries of colonial contact."
+        }
+    },
+    {
+        "language": "Tongan",
+        "aliases": [
+            "Tongan"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 100,000–200,000 people.",
+            "location": "This language is primarily spoken in Tonga.",
+            "history": "Missionaries helped establish its written form in the nineteenth century."
+        }
+    },
+    {
+        "language": "Tuvaluan",
+        "aliases": [
+            "Tuvaluan"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 10,000–15,000 people.",
+            "location": "This language is primarily spoken in Tuvalu.",
+            "history": "This language became an official language when its island nation gained independence in 1978."
+        }
+    },
+    {
+        "language": "Burmese",
+        "aliases": [
+            "Burmese"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 35–45 million people.",
+            "location": "This language is primarily spoken in Myanmar.",
+            "history": "The Myazedi inscription of 1113 contains an early written example."
+        }
+    },
+    {
+        "language": "Mandarin Chinese",
+        "aliases": [
+            "Chinese (Mandarin)",
+            "Mandarin",
+            "Mandarin Chinese",
+            "Chinese"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 1–1.2 billion people.",
+            "location": "This language is primarily spoken in China, Singapore, and Taiwan.",
+            "history": "A national standard based largely on Beijing pronunciation was established in the twentieth century."
+        }
+    },
+    {
+        "language": "Dzongkha",
+        "aliases": [
+            "Dzongkha"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 500,000–800,000 people.",
+            "location": "This language is primarily spoken in Bhutan.",
+            "history": "This language developed from the language used in historic fortress-monasteries and was designated the national language in 1971."
+        }
+    },
+    {
+        "language": "Khmer",
+        "aliases": [
+            "Khmer"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 16–18 million people.",
+            "location": "This language is primarily spoken in Cambodia.",
+            "history": "This language’s earliest inscriptions date to the pre-Angkorian period."
+        }
+    },
+    {
+        "language": "Lao",
+        "aliases": [
+            "Lao"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 5–8 million people.",
+            "location": "This language is primarily spoken in Laos.",
+            "history": "This language was a major language of the kingdom of Lan Xang, founded in 1353."
+        }
+    },
+    {
+        "language": "Thai",
+        "aliases": [
+            "Thai"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 60–70 million people.",
+            "location": "This language is primarily spoken in Thailand.",
+            "history": "An inscription traditionally dated to 1292 is associated with King Ramkhamhaeng."
+        }
+    },
+    {
+        "language": "Vietnamese",
+        "aliases": [
+            "Vietnamese"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 85–95 million people.",
+            "location": "This language is primarily spoken in Vietnam.",
+            "history": "A Latin-based writing system developed by missionaries gradually replaced earlier scripts in the modern era."
+        }
+    },
+    {
+        "language": "Azerbaijani",
+        "aliases": [
+            "Azerbaijani"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 20–30 million people.",
+            "location": "This language is primarily spoken in Azerbaijan and Iran.",
+            "history": "This language’s literary tradition flourished under the Safavid dynasty."
+        }
+    },
+    {
+        "language": "Estonian",
+        "aliases": [
+            "Estonian"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 1–1.2 million people.",
+            "location": "This language is primarily spoken in Estonia.",
+            "history": "A complete Bible translation appeared in 1739."
+        }
+    },
+    {
+        "language": "Finnish",
+        "aliases": [
+            "Finnish"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 5–6 million people.",
+            "location": "This language is primarily spoken in Finland.",
+            "history": "Mikael Agricola helped establish its written form in the sixteenth century."
+        }
+    },
+    {
+        "language": "Hungarian",
+        "aliases": [
+            "Hungarian"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 12–14 million people.",
+            "location": "This language is primarily spoken in Hungary.",
+            "history": "This language’s ancestors entered the Carpathian Basin around the end of the ninth century."
+        }
+    },
+    {
+        "language": "Kazakh",
+        "aliases": [
+            "Kazakh"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 13–16 million people.",
+            "location": "This language is primarily spoken in Kazakhstan.",
+            "history": "The poet Abai helped shape its modern literary tradition in the nineteenth century."
+        }
+    },
+    {
+        "language": "Kyrgyz",
+        "aliases": [
+            "Kyrgyz"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 5–6 million people.",
+            "location": "This language is primarily spoken in Kyrgyzstan.",
+            "history": "This language’s oral epic of Manas was recorded by scholars in the nineteenth century."
+        }
+    },
+    {
+        "language": "Turkish",
+        "aliases": [
+            "Turkish"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 85–95 million people.",
+            "location": "This language is primarily spoken in Turkey and Cyprus.",
+            "history": "A Latin-based alphabet replaced the Ottoman Arabic-based script in 1928."
+        }
+    },
+    {
+        "language": "Turkmen",
+        "aliases": [
+            "Turkmen"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 6–8 million people.",
+            "location": "This language is primarily spoken in Turkmenistan.",
+            "history": "This language adopted a Latin-based alphabet after the dissolution of the Soviet Union."
+        }
+    },
+    {
+        "language": "Uzbek",
+        "aliases": [
+            "Uzbek"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 30–35 million people.",
+            "location": "This language is primarily spoken in Uzbekistan.",
+            "history": "The fifteenth-century poet Ali-Shir Nava'i helped establish the literary prestige of its historical predecessor, Chagatai."
+        }
+    },
+    {
+        "language": "Kannada",
+        "aliases": [
+            "Kannada"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 45–60 million people.",
+            "location": "This language is primarily spoken in Karnataka in southern India.",
+            "history": "The ninth-century Kavirajamarga is an early surviving literary work."
+        }
+    },
+    {
+        "language": "Malayalam",
+        "aliases": [
+            "Malayalam"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 35–40 million people.",
+            "location": "This language is primarily spoken in Kerala in southern India.",
+            "history": "This language developed as a distinct literary language from the western dialects of early Tamil in the medieval period."
+        }
+    },
+    {
+        "language": "Tamil",
+        "aliases": [
+            "Tamil"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 80–90 million people.",
+            "location": "This language is primarily spoken in India, Sri Lanka, and Singapore.",
+            "history": "This language’s ancient Sangam literature dates back roughly two millennia."
+        }
+    },
+    {
+        "language": "Telugu",
+        "aliases": [
+            "Telugu"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 85–100 million people.",
+            "location": "This language is primarily spoken in Andhra Pradesh and Telangana in southern India.",
+            "history": "Nannaya began translating the Mahabharata into it in the eleventh century."
+        }
+    },
+    {
+        "language": "Aymara",
+        "aliases": [
+            "Aymara"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 2–3 million people.",
+            "location": "This language is primarily spoken in Bolivia and Peru.",
+            "history": "This language was spoken by communities around Lake Titicaca before Inca expansion."
+        }
+    },
+    {
+        "language": "Basque",
+        "aliases": [
+            "Basque",
+            "Euskara"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 700,000–1 million people.",
+            "location": "This language is primarily spoken in Spain and France.",
+            "history": "This language’s first printed book was published in 1545."
+        }
+    },
+    {
+        "language": "Georgian",
+        "aliases": [
+            "Georgian"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 3.5–4.5 million people.",
+            "location": "This language is primarily spoken in Georgia.",
+            "history": "This language’s earliest surviving inscriptions date to the fifth century."
+        }
+    },
+    {
+        "language": "Greenlandic / Kalaallisut",
+        "aliases": [
+            "Greenlandic",
+            "Kalaallisut",
+            "Greenlandic / Kalaallisut"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 50,000–60,000 people.",
+            "location": "This language is primarily spoken in Greenland.",
+            "history": "Samuel Kleinschmidt published an influential grammar in 1851."
+        }
+    },
+    {
+        "language": "Guaraní",
+        "aliases": [
+            "Guaraní",
+            "Guarani"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 6–8 million people.",
+            "location": "This language is primarily spoken in Paraguay and Bolivia.",
+            "history": "Jesuit missions produced written texts in it during the colonial period."
+        }
+    },
+    {
+        "language": "Inuktitut",
+        "aliases": [
+            "Inuktitut"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 35,000–45,000 people.",
+            "location": "This language is primarily spoken in Canada.",
+            "history": "Syllabic writing was adapted for it by missionaries in the nineteenth century."
+        }
+    },
+    {
+        "language": "Japanese",
+        "aliases": [
+            "Japanese"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 120–125 million people.",
+            "location": "This language is primarily spoken in Japan.",
+            "history": "The eighth-century Kojiki preserves early written records of the language."
+        }
+    },
+    {
+        "language": "Korean",
+        "aliases": [
+            "Korean"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 75–85 million people.",
+            "location": "This language is primarily spoken in South Korea and North Korea.",
+            "history": "King Sejong introduced a new alphabet for it in the fifteenth century."
+        }
+    },
+    {
+        "language": "Mongolian",
+        "aliases": [
+            "Mongolian"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 5–7 million people across its principal varieties.",
+            "location": "This language is primarily spoken in Mongolia.",
+            "history": "A vertical writing system derived from the Old Uyghur script was adopted during the Mongol Empire."
+        }
+    },
+    {
+        "language": "Quechua",
+        "aliases": [
+            "Quechua"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 8–10 million people across its varieties.",
+            "location": "This language is primarily spoken in Peru, Bolivia, and Ecuador.",
+            "history": "The Inca Empire helped spread it across the Andes."
+        }
+    },
+    {
+        "language": "Tibetan",
+        "aliases": [
+            "Tibetan"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 5–7 million people across its varieties.",
+            "location": "This language is primarily spoken in China, India, and Nepal.",
+            "history": "A writing system developed in the seventh century to support administration and Buddhist translation."
+        }
+    },
+    {
+        "language": "Uyghur",
+        "aliases": [
+            "Uyghur"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 10–12 million people.",
+            "location": "This language is primarily spoken in the Xinjiang region of China.",
+            "history": "This language developed from Central Asian Turkic literary traditions, including Chagatai."
+        }
+    },
+    {
+        "language": "Bislama",
+        "aliases": [
+            "Bislama"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 200,000–300,000 people.",
+            "location": "This language is primarily spoken in Vanuatu.",
+            "history": "This language developed through nineteenth-century Pacific labor recruitment and contact with English."
+        }
+    },
+    {
+        "language": "Haitian Creole",
+        "aliases": [
+            "Haitian Creole"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 11–13 million people.",
+            "location": "This language is primarily spoken in Haiti.",
+            "history": "This language emerged from contact among French and African languages in the colonial plantation society before independence in 1804."
+        }
+    },
+    {
+        "language": "Papiamento",
+        "aliases": [
+            "Papiamento"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 300,000–350,000 people.",
+            "location": "This language is primarily spoken in Aruba, Curaçao, and Bonaire.",
+            "history": "Written records date to the eighteenth century in the Dutch Caribbean."
+        }
+    },
+    {
+        "language": "Seychellois Creole",
+        "aliases": [
+            "Seychellois Creole"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 70,000–100,000 people.",
+            "location": "This language is primarily spoken in Seychelles.",
+            "history": "This language developed during French colonial settlement in the Indian Ocean in the eighteenth century."
+        }
+    },
+    {
+        "language": "Tok Pisin",
+        "aliases": [
+            "Tok Pisin"
+        ],
+        "hints": {
+            "speaker_count": "This language is spoken by approximately 4–6 million people.",
+            "location": "This language is primarily spoken in Papua New Guinea.",
+            "history": "This language developed through nineteenth-century plantation labor and trade in the Pacific."
+        }
+    },
+    {
+        "language": "New Zealand Sign Language",
+        "aliases": [
+            "New Zealand Sign Language (NZSL)",
+            "NZSL",
+            "New Zealand Sign Language"
+        ],
+        "hints": {
+            "speaker_count": "Approximately 20,000–25,000 people use this sign language.",
+            "location": "This language is primarily used in New Zealand.",
+            "history": "This language gained official-language status in 2006."
+        }
+    },
+    {
+        "language": "South African Sign Language",
+        "aliases": [
+            "South African Sign Language (SASL)",
+            "SASL",
+            "South African Sign Language"
+        ],
+        "hints": {
+            "speaker_count": "Broad estimates suggest that hundreds of thousands of people use this sign language, although precise totals vary.",
+            "location": "This language is primarily used in South Africa.",
+            "history": "This language became its country's twelfth official language in 2023."
+        }
+    },
+    {
+        "language": "South Korean Sign Language",
+        "aliases": [
+            "South Korean Sign Language",
+            "Korean Sign Language",
+            "KSL"
+        ],
+        "hints": {
+            "speaker_count": "Estimates suggest that tens of thousands to around 100,000 people use this sign language, although totals vary.",
+            "location": "This language is primarily used in South Korea.",
+            "history": "A 2016 law recognized it as a language of the country's Deaf community."
+        }
+    },
+    {
+        "language": "Zimbabwean Sign Language",
+        "aliases": [
+            "Zimbabwean Sign Language",
+            "ZSL"
+        ],
+        "hints": {
+            "speaker_count": "A few thousand people report using this sign language as their primary language in census data, although the overall number of users is uncertain.",
+            "location": "This language is primarily used in Zimbabwe.",
+            "history": "This language gained constitutional recognition in 2013."
+        }
+    }
+]
