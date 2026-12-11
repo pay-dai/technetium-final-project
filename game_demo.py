@@ -25,13 +25,6 @@ minigames available to play after each round.""")
     hints = round_data["hints"]
     aliases = round_data["aliases"]
 
-    print("Hints:")
-
-    for hint in hints:
-        print(hint)
-
-    print()
-
     #Evaluate the guess and prints the score.
     score = play_game(correct_language, aliases, hints)
 
