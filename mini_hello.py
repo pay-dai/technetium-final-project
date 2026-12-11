@@ -19,7 +19,7 @@ def hello_game(correct_language, hello, hello_aliases):
         points_scored: points earned while playing the minigame.
         0: If no points were earned playing the minigame. 
     """
-    print(f"Mini Game! Guess how to say 'hello' in {correct_language}")
+    print(f"Hello Guesser! Guess how to say 'hello' in {correct_language}")
     print("-Rules-")
     print("Your guess should be using the latin alphabet")
     print("Three guess! You are able to earn up to 100 points :)")
