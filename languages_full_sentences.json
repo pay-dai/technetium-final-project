@@ -1,6 +1,10 @@
 [
     {
         "language": "Afrikaans",
+        "hello": "Hallo",
+        "hello_aliases": [
+            "Hallo"
+        ],
         "aliases": [
             "Afrikaans"
         ],
@@ -12,6 +16,10 @@
     },
     {
         "language": "Albanian",
+        "hello": "Përshëndetje",
+        "hello_aliases": [
+            "Pershendetje"
+        ],
         "aliases": [
             "Albanian"
         ],
@@ -23,6 +31,10 @@
     },
     {
         "language": "Armenian",
+        "hello": "Barev",
+        "hello_aliases": [
+            "Barev"
+        ],
         "aliases": [
             "Armenian"
         ],
@@ -34,6 +46,10 @@
     },
     {
         "language": "Assamese",
+        "hello": "Nomoskar",
+        "hello_aliases": [
+            "Nomoskar"
+        ],
         "aliases": [
             "Assamese"
         ],
@@ -45,6 +61,10 @@
     },
     {
         "language": "Belarusian",
+        "hello": "Pryvitanne",
+        "hello_aliases": [
+            "Pryvitanne"
+        ],
         "aliases": [
             "Belarusian"
         ],
@@ -56,6 +76,10 @@
     },
     {
         "language": "Bengali / Bangla",
+        "hello": "Nomoskar",
+        "hello_aliases": [
+            "Nomoskar"
+        ],
         "aliases": [
             "Bengali",
             "Bangla",
@@ -69,6 +93,10 @@
     },
     {
         "language": "Bhojpuri",
+        "hello": "Pranam",
+        "hello_aliases": [
+            "Pranam"
+        ],
         "aliases": [
             "Bhojpuri"
         ],
@@ -80,6 +108,10 @@
     },
     {
         "language": "Bosnian",
+        "hello": "Zdravo",
+        "hello_aliases": [
+            "Zdravo"
+        ],
         "aliases": [
             "Bosnian"
         ],
@@ -91,6 +123,10 @@
     },
     {
         "language": "Bulgarian",
+        "hello": "Zdraveyte",
+        "hello_aliases": [
+            "Zdraveyte"
+        ],
         "aliases": [
             "Bulgarian"
         ],
@@ -102,6 +138,10 @@
     },
     {
         "language": "Catalan",
+        "hello": "Hola",
+        "hello_aliases": [
+            "Hola"
+        ],
         "aliases": [
             "Catalan"
         ],
@@ -113,6 +153,10 @@
     },
     {
         "language": "Chavacano",
+        "hello": "Hola",
+        "hello_aliases": [
+            "Hola"
+        ],
         "aliases": [
             "Chavacano"
         ],
@@ -124,6 +168,10 @@
     },
     {
         "language": "Croatian",
+        "hello": "Bok",
+        "hello_aliases": [
+            "Bok"
+        ],
         "aliases": [
             "Croatian"
         ],
@@ -135,6 +183,10 @@
     },
     {
         "language": "Czech",
+        "hello": "Ahoj",
+        "hello_aliases": [
+            "Ahoj"
+        ],
         "aliases": [
             "Czech"
         ],
@@ -146,6 +198,10 @@
     },
     {
         "language": "Danish",
+        "hello": "Hej",
+        "hello_aliases": [
+            "Hej"
+        ],
         "aliases": [
             "Danish"
         ],
@@ -157,6 +213,10 @@
     },
     {
         "language": "Dogri",
+        "hello": "Namaste",
+        "hello_aliases": [
+            "Namaste"
+        ],
         "aliases": [
             "Dogri"
         ],
@@ -168,6 +228,10 @@
     },
     {
         "language": "Dutch",
+        "hello": "Hallo",
+        "hello_aliases": [
+            "Hallo"
+        ],
         "aliases": [
             "Dutch"
         ],
@@ -179,6 +243,10 @@
     },
     {
         "language": "English",
+        "hello": "Hello",
+        "hello_aliases": [
+            "Hello"
+        ],
         "aliases": [
             "English"
         ],
@@ -190,6 +258,10 @@
     },
     {
         "language": "French",
+        "hello": "Bonjour",
+        "hello_aliases": [
+            "Bonjour"
+        ],
         "aliases": [
             "French"
         ],
@@ -201,6 +273,10 @@
     },
     {
         "language": "Galician",
+        "hello": "Ola",
+        "hello_aliases": [
+            "Ola"
+        ],
         "aliases": [
             "Galician"
         ],
@@ -212,6 +288,10 @@
     },
     {
         "language": "German",
+        "hello": "Hallo",
+        "hello_aliases": [
+            "Hallo"
+        ],
         "aliases": [
             "German"
         ],
@@ -223,6 +303,10 @@
     },
     {
         "language": "Greek",
+        "hello": "Yia sou",
+        "hello_aliases": [
+            "Yia sou"
+        ],
         "aliases": [
             "Greek"
         ],
@@ -234,6 +318,10 @@
     },
     {
         "language": "Gujarati",
+        "hello": "Namaste",
+        "hello_aliases": [
+            "Namaste"
+        ],
         "aliases": [
             "Gujarati"
         ],
@@ -245,6 +333,10 @@
     },
     {
         "language": "Hindi",
+        "hello": "Namaste",
+        "hello_aliases": [
+            "Namaste"
+        ],
         "aliases": [
             "Hindi"
         ],
@@ -256,6 +348,10 @@
     },
     {
         "language": "Icelandic",
+        "hello": "Halló",
+        "hello_aliases": [
+            "Hallo"
+        ],
         "aliases": [
             "Icelandic"
         ],
@@ -267,6 +363,10 @@
     },
     {
         "language": "Irish",
+        "hello": "Dia duit",
+        "hello_aliases": [
+            "Dia duit"
+        ],
         "aliases": [
             "Irish",
             "Gaeilge"
@@ -279,6 +379,10 @@
     },
     {
         "language": "Italian",
+        "hello": "Ciao",
+        "hello_aliases": [
+            "Ciao"
+        ],
         "aliases": [
             "Italian"
         ],
@@ -290,6 +394,10 @@
     },
     {
         "language": "Kashmiri",
+        "hello": "Adab",
+        "hello_aliases": [
+            "Adab"
+        ],
         "aliases": [
             "Kashmiri"
         ],
@@ -301,6 +409,10 @@
     },
     {
         "language": "Konkani",
+        "hello": "Namaskar",
+        "hello_aliases": [
+            "Namaskar"
+        ],
         "aliases": [
             "Konkani"
         ],
@@ -312,6 +424,10 @@
     },
     {
         "language": "Kurdish",
+        "hello": "Silav",
+        "hello_aliases": [
+            "Silav"
+        ],
         "aliases": [
             "Kurdish"
         ],
@@ -323,6 +439,10 @@
     },
     {
         "language": "Latvian",
+        "hello": "Sveiki",
+        "hello_aliases": [
+            "Sveiki"
+        ],
         "aliases": [
             "Latvian"
         ],
@@ -334,6 +454,10 @@
     },
     {
         "language": "Lithuanian",
+        "hello": "Labas",
+        "hello_aliases": [
+            "Labas"
+        ],
         "aliases": [
             "Lithuanian"
         ],
@@ -345,6 +469,10 @@
     },
     {
         "language": "Luxembourgish",
+        "hello": "Moien",
+        "hello_aliases": [
+            "Moien"
+        ],
         "aliases": [
             "Luxembourgish"
         ],
@@ -356,6 +484,10 @@
     },
     {
         "language": "Macedonian",
+        "hello": "Zdravo",
+        "hello_aliases": [
+            "Zdravo"
+        ],
         "aliases": [
             "Macedonian"
         ],
@@ -367,6 +499,10 @@
     },
     {
         "language": "Maithili",
+        "hello": "Pranam",
+        "hello_aliases": [
+            "Pranam"
+        ],
         "aliases": [
             "Maithili"
         ],
@@ -378,6 +514,10 @@
     },
     {
         "language": "Marathi",
+        "hello": "Namaskar",
+        "hello_aliases": [
+            "Namaskar"
+        ],
         "aliases": [
             "Marathi"
         ],
@@ -389,6 +529,10 @@
     },
     {
         "language": "Montenegrin",
+        "hello": "Zdravo",
+        "hello_aliases": [
+            "Zdravo"
+        ],
         "aliases": [
             "Montenegrin"
         ],
@@ -400,6 +544,10 @@
     },
     {
         "language": "Nepali",
+        "hello": "Namaste",
+        "hello_aliases": [
+            "Namaste"
+        ],
         "aliases": [
             "Nepali"
         ],
@@ -411,6 +559,10 @@
     },
     {
         "language": "Norwegian",
+        "hello": "Hei",
+        "hello_aliases": [
+            "Hei"
+        ],
         "aliases": [
             "Norwegian"
         ],
@@ -422,6 +574,10 @@
     },
     {
         "language": "Odia / Oriya",
+        "hello": "Namaskar",
+        "hello_aliases": [
+            "Namaskar"
+        ],
         "aliases": [
             "Odia",
             "Oriya",
@@ -435,6 +591,10 @@
     },
     {
         "language": "Ossetian",
+        "hello": "Salam",
+        "hello_aliases": [
+            "Salam"
+        ],
         "aliases": [
             "Ossetian"
         ],
@@ -446,6 +606,10 @@
     },
     {
         "language": "Pashto",
+        "hello": "Salaam",
+        "hello_aliases": [
+            "Salaam"
+        ],
         "aliases": [
             "Pashto"
         ],
@@ -457,6 +621,10 @@
     },
     {
         "language": "Persian / Dari / Tajik",
+        "hello": "Salaam",
+        "hello_aliases": [
+            "Salaam"
+        ],
         "aliases": [
             "Persian",
             "Dari",
@@ -471,6 +639,10 @@
     },
     {
         "language": "Polish",
+        "hello": "Cześć",
+        "hello_aliases": [
+            "Czesc"
+        ],
         "aliases": [
             "Polish"
         ],
@@ -482,6 +654,10 @@
     },
     {
         "language": "Portuguese",
+        "hello": "Olá",
+        "hello_aliases": [
+            "Ola"
+        ],
         "aliases": [
             "Portuguese"
         ],
@@ -493,6 +669,10 @@
     },
     {
         "language": "Punjabi",
+        "hello": "Sat Sri Akal",
+        "hello_aliases": [
+            "Sat Sri Akal"
+        ],
         "aliases": [
             "Punjabi"
         ],
@@ -504,6 +684,10 @@
     },
     {
         "language": "Romanian / Moldovan",
+        "hello": "Salut",
+        "hello_aliases": [
+            "Salut"
+        ],
         "aliases": [
             "Romanian",
             "Moldovan",
@@ -517,6 +701,10 @@
     },
     {
         "language": "Romansh",
+        "hello": "Allegra",
+        "hello_aliases": [
+            "Allegra"
+        ],
         "aliases": [
             "Romansh"
         ],
@@ -528,6 +716,10 @@
     },
     {
         "language": "Russian",
+        "hello": "Privet",
+        "hello_aliases": [
+            "Privet"
+        ],
         "aliases": [
             "Russian"
         ],
@@ -539,6 +731,10 @@
     },
     {
         "language": "Sanskrit",
+        "hello": "Namaste",
+        "hello_aliases": [
+            "Namaste"
+        ],
         "aliases": [
             "Sanskrit"
         ],
@@ -550,6 +746,10 @@
     },
     {
         "language": "Santali",
+        "hello": "Johar",
+        "hello_aliases": [
+            "Johar"
+        ],
         "aliases": [
             "Santali"
         ],
@@ -561,6 +761,10 @@
     },
     {
         "language": "Serbian",
+        "hello": "Zdravo",
+        "hello_aliases": [
+            "Zdravo"
+        ],
         "aliases": [
             "Serbian"
         ],
@@ -572,6 +776,10 @@
     },
     {
         "language": "Sindhi",
+        "hello": "Salaam",
+        "hello_aliases": [
+            "Salaam"
+        ],
         "aliases": [
             "Sindhi"
         ],
@@ -583,6 +791,10 @@
     },
     {
         "language": "Sinhala",
+        "hello": "Ayubowan",
+        "hello_aliases": [
+            "Ayubowan"
+        ],
         "aliases": [
             "Sinhala"
         ],
@@ -594,6 +806,10 @@
     },
     {
         "language": "Slovak",
+        "hello": "Ahoj",
+        "hello_aliases": [
+            "Ahoj"
+        ],
         "aliases": [
             "Slovak"
         ],
@@ -605,6 +821,10 @@
     },
     {
         "language": "Slovenian",
+        "hello": "Živjo",
+        "hello_aliases": [
+            "Zivjo"
+        ],
         "aliases": [
             "Slovenian"
         ],
@@ -616,6 +836,10 @@
     },
     {
         "language": "Spanish",
+        "hello": "Hola",
+        "hello_aliases": [
+            "Hola"
+        ],
         "aliases": [
             "Spanish"
         ],
@@ -627,6 +851,10 @@
     },
     {
         "language": "Swedish",
+        "hello": "Hej",
+        "hello_aliases": [
+            "Hej"
+        ],
         "aliases": [
             "Swedish"
         ],
@@ -638,6 +866,10 @@
     },
     {
         "language": "Ukrainian",
+        "hello": "Pryvit",
+        "hello_aliases": [
+            "Pryvit"
+        ],
         "aliases": [
             "Ukrainian"
         ],
@@ -649,6 +881,10 @@
     },
     {
         "language": "Urdu",
+        "hello": "Assalamu alaikum",
+        "hello_aliases": [
+            "Assalamu alaikum"
+        ],
         "aliases": [
             "Urdu"
         ],
@@ -660,6 +896,10 @@
     },
     {
         "language": "Welsh",
+        "hello": "Helo",
+        "hello_aliases": [
+            "Helo"
+        ],
         "aliases": [
             "Welsh",
             "Cymraeg"
@@ -672,6 +912,10 @@
     },
     {
         "language": "Amharic",
+        "hello": "Selam",
+        "hello_aliases": [
+            "Selam"
+        ],
         "aliases": [
             "Amharic"
         ],
@@ -683,6 +927,10 @@
     },
     {
         "language": "Arabic",
+        "hello": "Marhaba",
+        "hello_aliases": [
+            "Marhaba"
+        ],
         "aliases": [
             "Arabic"
         ],
@@ -694,6 +942,10 @@
     },
     {
         "language": "Berber / Tamazight",
+        "hello": "Azul",
+        "hello_aliases": [
+            "Azul"
+        ],
         "aliases": [
             "Berber",
             "Tamazight",
@@ -707,6 +959,10 @@
     },
     {
         "language": "Hausa",
+        "hello": "Sannu",
+        "hello_aliases": [
+            "Sannu"
+        ],
         "aliases": [
             "Hausa"
         ],
@@ -718,6 +974,10 @@
     },
     {
         "language": "Hebrew",
+        "hello": "Shalom",
+        "hello_aliases": [
+            "Shalom"
+        ],
         "aliases": [
             "Hebrew"
         ],
@@ -729,6 +989,10 @@
     },
     {
         "language": "Maltese",
+        "hello": "Bongu",
+        "hello_aliases": [
+            "Bongu"
+        ],
         "aliases": [
             "Maltese"
         ],
@@ -740,6 +1004,10 @@
     },
     {
         "language": "Oromo",
+        "hello": "Akkam",
+        "hello_aliases": [
+            "Akkam"
+        ],
         "aliases": [
             "Oromo"
         ],
@@ -751,6 +1019,10 @@
     },
     {
         "language": "Somali",
+        "hello": "Salaan",
+        "hello_aliases": [
+            "Salaan"
+        ],
         "aliases": [
             "Somali"
         ],
@@ -762,6 +1034,10 @@
     },
     {
         "language": "Tigrinya",
+        "hello": "Selam",
+        "hello_aliases": [
+            "Selam"
+        ],
         "aliases": [
             "Tigrinya"
         ],
@@ -773,6 +1049,10 @@
     },
     {
         "language": "Chewa / Nyanja",
+        "hello": "Moni",
+        "hello_aliases": [
+            "Moni"
+        ],
         "aliases": [
             "Chewa",
             "Nyanja",
@@ -786,6 +1066,10 @@
     },
     {
         "language": "Chibarwe",
+        "hello": "Mwadini",
+        "hello_aliases": [
+            "Mwadini"
+        ],
         "aliases": [
             "Chibarwe"
         ],
@@ -797,6 +1081,10 @@
     },
     {
         "language": "Fulani / Fula",
+        "hello": "Jaarama",
+        "hello_aliases": [
+            "Jaarama"
+        ],
         "aliases": [
             "Fulani",
             "Fula",
@@ -812,6 +1100,10 @@
     },
     {
         "language": "Kinyarwanda",
+        "hello": "Muraho",
+        "hello_aliases": [
+            "Muraho"
+        ],
         "aliases": [
             "Kinyarwanda"
         ],
@@ -823,6 +1115,10 @@
     },
     {
         "language": "Kirundi",
+        "hello": "Amahoro",
+        "hello_aliases": [
+            "Amahoro"
+        ],
         "aliases": [
             "Kirundi"
         ],
@@ -834,6 +1130,10 @@
     },
     {
         "language": "Lingala",
+        "hello": "Mbote",
+        "hello_aliases": [
+            "Mbote"
+        ],
         "aliases": [
             "Lingala"
         ],
@@ -845,6 +1145,10 @@
     },
     {
         "language": "Luganda",
+        "hello": "Oli otya",
+        "hello_aliases": [
+            "Oli otya"
+        ],
         "aliases": [
             "Luganda",
             "Ganda"
@@ -857,6 +1161,10 @@
     },
     {
         "language": "Malagasy",
+        "hello": "Salama",
+        "hello_aliases": [
+            "Salama"
+        ],
         "aliases": [
             "Malagasy"
         ],
@@ -868,6 +1176,10 @@
     },
     {
         "language": "Ndebele",
+        "hello": "Sawubona",
+        "hello_aliases": [
+            "Sawubona"
+        ],
         "aliases": [
             "Ndebele"
         ],
@@ -879,6 +1191,10 @@
     },
     {
         "language": "Ndau",
+        "hello": "Mhoroi",
+        "hello_aliases": [
+            "Mhoroi"
+        ],
         "aliases": [
             "Ndau"
         ],
@@ -890,6 +1206,10 @@
     },
     {
         "language": "Northern Sotho / Sepedi",
+        "hello": "Dumela",
+        "hello_aliases": [
+            "Dumela"
+        ],
         "aliases": [
             "Northern Sotho",
             "Sepedi",
@@ -904,6 +1224,10 @@
     },
     {
         "language": "Sango",
+        "hello": "Bara ala",
+        "hello_aliases": [
+            "Bara ala"
+        ],
         "aliases": [
             "Sango"
         ],
@@ -915,6 +1239,10 @@
     },
     {
         "language": "Sena",
+        "hello": "Mwadzuka",
+        "hello_aliases": [
+            "Mwadzuka"
+        ],
         "aliases": [
             "Sena"
         ],
@@ -926,6 +1254,10 @@
     },
     {
         "language": "Shona",
+        "hello": "Mhoroi",
+        "hello_aliases": [
+            "Mhoroi"
+        ],
         "aliases": [
             "Shona"
         ],
@@ -937,6 +1269,10 @@
     },
     {
         "language": "Southern Sotho",
+        "hello": "Dumela",
+        "hello_aliases": [
+            "Dumela"
+        ],
         "aliases": [
             "Southern Sotho",
             "Sesotho",
@@ -950,6 +1286,10 @@
     },
     {
         "language": "Swahili / Kiswahili",
+        "hello": "Hujambo",
+        "hello_aliases": [
+            "Hujambo"
+        ],
         "aliases": [
             "Swahili",
             "Kiswahili",
@@ -963,6 +1303,10 @@
     },
     {
         "language": "Swati / Swazi",
+        "hello": "Sawubona",
+        "hello_aliases": [
+            "Sawubona"
+        ],
         "aliases": [
             "Swati",
             "Swazi",
@@ -976,6 +1320,10 @@
     },
     {
         "language": "Tonga",
+        "hello": "Mwapona",
+        "hello_aliases": [
+            "Mwapona"
+        ],
         "aliases": [
             "Tonga"
         ],
@@ -987,6 +1335,10 @@
     },
     {
         "language": "Tshiluba",
+        "hello": "Moyo",
+        "hello_aliases": [
+            "Moyo"
+        ],
         "aliases": [
             "Tshiluba",
             "Luba-Kasai",
@@ -1000,6 +1352,10 @@
     },
     {
         "language": "Tsonga",
+        "hello": "Avuxeni",
+        "hello_aliases": [
+            "Avuxeni"
+        ],
         "aliases": [
             "Tsonga",
             "itsonga",
@@ -1013,6 +1369,10 @@
     },
     {
         "language": "Tswana",
+        "hello": "Dumela",
+        "hello_aliases": [
+            "Dumela"
+        ],
         "aliases": [
             "Tswana"
         ],
@@ -1024,6 +1384,10 @@
     },
     {
         "language": "Venda",
+        "hello": "Ndaa",
+        "hello_aliases": [
+            "Ndaa"
+        ],
         "aliases": [
             "Venda"
         ],
@@ -1035,6 +1399,10 @@
     },
     {
         "language": "Wolof",
+        "hello": "Salaamaleekum",
+        "hello_aliases": [
+            "Salaamaleekum"
+        ],
         "aliases": [
             "Wolof"
         ],
@@ -1046,6 +1414,10 @@
     },
     {
         "language": "Xhosa",
+        "hello": "Molo",
+        "hello_aliases": [
+            "Molo"
+        ],
         "aliases": [
             "Xhosa"
         ],
@@ -1057,6 +1429,10 @@
     },
     {
         "language": "Yoruba",
+        "hello": "Bawo",
+        "hello_aliases": [
+            "Bawo"
+        ],
         "aliases": [
             "Yoruba"
         ],
@@ -1068,6 +1444,10 @@
     },
     {
         "language": "Zulu",
+        "hello": "Sawubona",
+        "hello_aliases": [
+            "Sawubona"
+        ],
         "aliases": [
             "Zulu"
         ],
@@ -1079,6 +1459,10 @@
     },
     {
         "language": "Fijian",
+        "hello": "Bula",
+        "hello_aliases": [
+            "Bula"
+        ],
         "aliases": [
             "Fijian"
         ],
@@ -1090,6 +1474,10 @@
     },
     {
         "language": "Filipino / Tagalog",
+        "hello": "Kumusta",
+        "hello_aliases": [
+            "Kumusta"
+        ],
         "aliases": [
             "Filipino",
             "Tagalog",
@@ -1103,6 +1491,10 @@
     },
     {
         "language": "Hiri Motu",
+        "hello": "Kada namona",
+        "hello_aliases": [
+            "Kada namona"
+        ],
         "aliases": [
             "Hiri Motu"
         ],
@@ -1114,6 +1506,10 @@
     },
     {
         "language": "Indonesian",
+        "hello": "Halo",
+        "hello_aliases": [
+            "Halo"
+        ],
         "aliases": [
             "Indonesian"
         ],
@@ -1125,6 +1521,10 @@
     },
     {
         "language": "Malay",
+        "hello": "Salam",
+        "hello_aliases": [
+            "Salam"
+        ],
         "aliases": [
             "Malay"
         ],
@@ -1136,6 +1536,10 @@
     },
     {
         "language": "Māori",
+        "hello": "Kia ora",
+        "hello_aliases": [
+            "Kia ora"
+        ],
         "aliases": [
             "Māori",
             "Maori"
@@ -1148,6 +1552,10 @@
     },
     {
         "language": "Marshallese",
+        "hello": "Iokwe",
+        "hello_aliases": [
+            "Iokwe"
+        ],
         "aliases": [
             "Marshallese"
         ],
@@ -1159,6 +1567,10 @@
     },
     {
         "language": "Nauruan",
+        "hello": "Ekamawir omo",
+        "hello_aliases": [
+            "Ekamawir omo"
+        ],
         "aliases": [
             "Nauruan"
         ],
@@ -1170,6 +1582,10 @@
     },
     {
         "language": "Palauan",
+        "hello": "Alii",
+        "hello_aliases": [
+            "Alii"
+        ],
         "aliases": [
             "Palauan"
         ],
@@ -1181,6 +1597,10 @@
     },
     {
         "language": "Samoan",
+        "hello": "Talofa",
+        "hello_aliases": [
+            "Talofa"
+        ],
         "aliases": [
             "Samoan"
         ],
@@ -1192,6 +1612,10 @@
     },
     {
         "language": "Tetum",
+        "hello": "Olá",
+        "hello_aliases": [
+            "Ola"
+        ],
         "aliases": [
             "Tetum"
         ],
@@ -1203,6 +1627,10 @@
     },
     {
         "language": "Tongan",
+        "hello": "Mālō e lelei",
+        "hello_aliases": [
+            "Malo e lelei"
+        ],
         "aliases": [
             "Tongan"
         ],
@@ -1214,6 +1642,10 @@
     },
     {
         "language": "Tuvaluan",
+        "hello": "Talofa",
+        "hello_aliases": [
+            "Talofa"
+        ],
         "aliases": [
             "Tuvaluan"
         ],
@@ -1225,6 +1657,10 @@
     },
     {
         "language": "Burmese",
+        "hello": "Mingalaba",
+        "hello_aliases": [
+            "Mingalaba"
+        ],
         "aliases": [
             "Burmese"
         ],
@@ -1236,6 +1672,10 @@
     },
     {
         "language": "Mandarin Chinese",
+        "hello": "Nǐ hǎo",
+        "hello_aliases": [
+            "Ni hao"
+        ],
         "aliases": [
             "Chinese (Mandarin)",
             "Mandarin",
@@ -1250,6 +1690,10 @@
     },
     {
         "language": "Dzongkha",
+        "hello": "Kuzu zangpo",
+        "hello_aliases": [
+            "Kuzu zangpo"
+        ],
         "aliases": [
             "Dzongkha"
         ],
@@ -1261,6 +1705,10 @@
     },
     {
         "language": "Khmer",
+        "hello": "Suostei",
+        "hello_aliases": [
+            "Suostei"
+        ],
         "aliases": [
             "Khmer"
         ],
@@ -1272,6 +1720,10 @@
     },
     {
         "language": "Lao",
+        "hello": "Sabaidee",
+        "hello_aliases": [
+            "Sabaidee"
+        ],
         "aliases": [
             "Lao"
         ],
@@ -1283,6 +1735,10 @@
     },
     {
         "language": "Thai",
+        "hello": "Sawasdee",
+        "hello_aliases": [
+            "Sawasdee"
+        ],
         "aliases": [
             "Thai"
         ],
@@ -1294,6 +1750,10 @@
     },
     {
         "language": "Vietnamese",
+        "hello": "Xin chào",
+        "hello_aliases": [
+            "Xin chao"
+        ],
         "aliases": [
             "Vietnamese"
         ],
@@ -1305,6 +1765,10 @@
     },
     {
         "language": "Azerbaijani",
+        "hello": "Salam",
+        "hello_aliases": [
+            "Salam"
+        ],
         "aliases": [
             "Azerbaijani"
         ],
@@ -1316,6 +1780,10 @@
     },
     {
         "language": "Estonian",
+        "hello": "Tere",
+        "hello_aliases": [
+            "Tere"
+        ],
         "aliases": [
             "Estonian"
         ],
@@ -1327,6 +1795,10 @@
     },
     {
         "language": "Finnish",
+        "hello": "Hei",
+        "hello_aliases": [
+            "Hei"
+        ],
         "aliases": [
             "Finnish"
         ],
@@ -1338,6 +1810,10 @@
     },
     {
         "language": "Hungarian",
+        "hello": "Szia",
+        "hello_aliases": [
+            "Szia"
+        ],
         "aliases": [
             "Hungarian"
         ],
@@ -1349,6 +1825,10 @@
     },
     {
         "language": "Kazakh",
+        "hello": "Sälem",
+        "hello_aliases": [
+            "Salem"
+        ],
         "aliases": [
             "Kazakh"
         ],
@@ -1360,6 +1840,10 @@
     },
     {
         "language": "Kyrgyz",
+        "hello": "Salam",
+        "hello_aliases": [
+            "Salam"
+        ],
         "aliases": [
             "Kyrgyz"
         ],
@@ -1371,6 +1855,10 @@
     },
     {
         "language": "Turkish",
+        "hello": "Merhaba",
+        "hello_aliases": [
+            "Merhaba"
+        ],
         "aliases": [
             "Turkish"
         ],
@@ -1382,6 +1870,10 @@
     },
     {
         "language": "Turkmen",
+        "hello": "Salam",
+        "hello_aliases": [
+            "Salam"
+        ],
         "aliases": [
             "Turkmen"
         ],
@@ -1393,6 +1885,10 @@
     },
     {
         "language": "Uzbek",
+        "hello": "Salom",
+        "hello_aliases": [
+            "Salom"
+        ],
         "aliases": [
             "Uzbek"
         ],
@@ -1404,6 +1900,10 @@
     },
     {
         "language": "Kannada",
+        "hello": "Namaskara",
+        "hello_aliases": [
+            "Namaskara"
+        ],
         "aliases": [
             "Kannada"
         ],
@@ -1415,6 +1915,10 @@
     },
     {
         "language": "Malayalam",
+        "hello": "Namaskaram",
+        "hello_aliases": [
+            "Namaskaram"
+        ],
         "aliases": [
             "Malayalam"
         ],
@@ -1426,6 +1930,10 @@
     },
     {
         "language": "Tamil",
+        "hello": "Vanakkam",
+        "hello_aliases": [
+            "Vanakkam"
+        ],
         "aliases": [
             "Tamil"
         ],
@@ -1437,6 +1945,10 @@
     },
     {
         "language": "Telugu",
+        "hello": "Namaskaram",
+        "hello_aliases": [
+            "Namaskaram"
+        ],
         "aliases": [
             "Telugu"
         ],
@@ -1448,6 +1960,10 @@
     },
     {
         "language": "Aymara",
+        "hello": "Kamisaraki",
+        "hello_aliases": [
+            "Kamisaraki"
+        ],
         "aliases": [
             "Aymara"
         ],
@@ -1459,6 +1975,10 @@
     },
     {
         "language": "Basque",
+        "hello": "Kaixo",
+        "hello_aliases": [
+            "Kaixo"
+        ],
         "aliases": [
             "Basque",
             "Euskara"
@@ -1471,6 +1991,10 @@
     },
     {
         "language": "Georgian",
+        "hello": "Gamarjoba",
+        "hello_aliases": [
+            "Gamarjoba"
+        ],
         "aliases": [
             "Georgian"
         ],
@@ -1482,6 +2006,10 @@
     },
     {
         "language": "Greenlandic / Kalaallisut",
+        "hello": "Aluu",
+        "hello_aliases": [
+            "Aluu"
+        ],
         "aliases": [
             "Greenlandic",
             "Kalaallisut",
@@ -1495,6 +2023,10 @@
     },
     {
         "language": "Guaraní",
+        "hello": "Mba'éichapa",
+        "hello_aliases": [
+            "Mba'eichapa"
+        ],
         "aliases": [
             "Guaraní",
             "Guarani"
@@ -1507,6 +2039,10 @@
     },
     {
         "language": "Inuktitut",
+        "hello": "Ai",
+        "hello_aliases": [
+            "Ai"
+        ],
         "aliases": [
             "Inuktitut"
         ],
@@ -1518,6 +2054,10 @@
     },
     {
         "language": "Japanese",
+        "hello": "Konnichiwa",
+        "hello_aliases": [
+            "Konnichiwa"
+        ],
         "aliases": [
             "Japanese"
         ],
@@ -1529,6 +2069,10 @@
     },
     {
         "language": "Korean",
+        "hello": "Annyeonghaseyo",
+        "hello_aliases": [
+            "Annyeonghaseyo"
+        ],
         "aliases": [
             "Korean"
         ],
@@ -1540,6 +2084,10 @@
     },
     {
         "language": "Mongolian",
+        "hello": "Sain uu",
+        "hello_aliases": [
+            "Sain uu"
+        ],
         "aliases": [
             "Mongolian"
         ],
@@ -1551,6 +2099,10 @@
     },
     {
         "language": "Quechua",
+        "hello": "Rimaykullayki",
+        "hello_aliases": [
+            "Rimaykullayki"
+        ],
         "aliases": [
             "Quechua"
         ],
@@ -1562,6 +2114,10 @@
     },
     {
         "language": "Tibetan",
+        "hello": "Tashi delek",
+        "hello_aliases": [
+            "Tashi delek"
+        ],
         "aliases": [
             "Tibetan"
         ],
@@ -1573,6 +2129,10 @@
     },
     {
         "language": "Uyghur",
+        "hello": "Yaxshimusiz",
+        "hello_aliases": [
+            "Yaxshimusiz"
+        ],
         "aliases": [
             "Uyghur"
         ],
@@ -1584,6 +2144,10 @@
     },
     {
         "language": "Bislama",
+        "hello": "Halo",
+        "hello_aliases": [
+            "Halo"
+        ],
         "aliases": [
             "Bislama"
         ],
@@ -1595,6 +2159,10 @@
     },
     {
         "language": "Haitian Creole",
+        "hello": "Bonjou",
+        "hello_aliases": [
+            "Bonjou"
+        ],
         "aliases": [
             "Haitian Creole"
         ],
@@ -1606,6 +2174,10 @@
     },
     {
         "language": "Papiamento",
+        "hello": "Bon dia",
+        "hello_aliases": [
+            "Bon dia"
+        ],
         "aliases": [
             "Papiamento"
         ],
@@ -1617,6 +2189,10 @@
     },
     {
         "language": "Seychellois Creole",
+        "hello": "Bonzour",
+        "hello_aliases": [
+            "Bonzour"
+        ],
         "aliases": [
             "Seychellois Creole"
         ],
@@ -1628,6 +2204,10 @@
     },
     {
         "language": "Tok Pisin",
+        "hello": "Halo",
+        "hello_aliases": [
+            "Halo"
+        ],
         "aliases": [
             "Tok Pisin"
         ],
@@ -1639,6 +2219,8 @@
     },
     {
         "language": "New Zealand Sign Language",
+        "hello": null,
+        "hello_aliases": [],
         "aliases": [
             "New Zealand Sign Language (NZSL)",
             "NZSL",
@@ -1652,6 +2234,8 @@
     },
     {
         "language": "South African Sign Language",
+        "hello": null,
+        "hello_aliases": [],
         "aliases": [
             "South African Sign Language (SASL)",
             "SASL",
@@ -1665,6 +2249,8 @@
     },
     {
         "language": "South Korean Sign Language",
+        "hello": null,
+        "hello_aliases": [],
         "aliases": [
             "South Korean Sign Language",
             "Korean Sign Language",
@@ -1678,6 +2264,8 @@
     },
     {
         "language": "Zimbabwean Sign Language",
+        "hello": null,
+        "hello_aliases": [],
         "aliases": [
             "Zimbabwean Sign Language",
             "ZSL"
