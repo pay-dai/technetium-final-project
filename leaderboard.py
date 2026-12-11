@@ -29,7 +29,9 @@ def build_leaderboard(rounds):
             }
         
         player_stats[username]["total_score"] += score
-        player_stats[username]["rounds_played"] += 1
+        player_stats[username]["rounds_played"] += round_result.get(
+            "rounds_played", + 1
+        )
     
     leaderboard = sorted(player_stats.values(), key=lambda player:
         player["rounds_played"])
@@ -42,3 +44,41 @@ def build_leaderboard(rounds):
         player["rank"] = rank
         rank += 1
     return leaderboard
+
+def update_user_stats(username, rounds, users):
+    """ Add points earned, games played, and wins earned to a player's lifetime
+    statistics.
+    
+    Args:
+        username(str): the registered players username.
+        rounds(list): Contains score, bonus_points, and wins for each completed
+        main main game round.
+        users(dict): registered users and their existing statistics.
+    Returns:
+        dict: the players updated profile
+    Raises:
+        ValueError: if the username is not registered
+    Author: Jason Ayala
+    Technique: Conditional expressions.
+    """
+    
+    if username not in users:
+        raise ValueError
+    
+    points_earned = 0
+    games_played = 0
+    wins_earned = 0
+    
+    for round_result in rounds:
+        points_earned += round_result["score"]
+        points_earned += round_result["bonus_points"]
+        games_played += 1
+        wins_earned += 1 if round_result["won"] else 0
+    
+    profile = users[username]
+    
+    profile["total_score"] += points_earned
+    profile["rounds_played"] += games_played
+    profile["wins"] += wins_earned
+    
+    return profile
