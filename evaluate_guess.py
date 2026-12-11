@@ -8,7 +8,7 @@ points = {1 : 600,
           3 : 200}
 max_attempts = 3
 
-def play_game(correct_language, aliases):
+def play_game(correct_language, aliases, hints):
     """
     Play game and get three tries to win.
     Args:
@@ -23,6 +23,7 @@ def play_game(correct_language, aliases):
         accepted_names.append(alias.lower())
         
     for attempt in range (1, max_attempts + 1):
+        print(hints[attempt - 1])
         guess = input("This language is: ")
         if guess.lower() in accepted_names:
             points_scored = points[attempt]
