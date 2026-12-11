@@ -1,5 +1,15 @@
 import json
 
+def load_users(filename="profiles.json"):
+    """Summary: Loads existing user information from the JSON file"""
+    with open(filename, "r") as file:
+        return json.load(file)
+    
+def save_users(users, filename="profiles.json"):
+    """Summary: Saves user states to JSON file """
+    with open(filename, "w") as file:
+        json.dump(users, file, indent=4)
+
 def user_registration(username, password, users, filename= "profiles.json"):
     """ 
         Summary: Takes in a username and password from the player and stores their information in the "users" dictionary.
@@ -41,10 +51,10 @@ def user_registration(username, password, users, filename= "profiles.json"):
         password = input("Enter a new password: ")
 
     users[username] = {
-        "Password": password,
-        "Score": 0,
-        "Game Play": 0,
-        "Wins": 0
+    "Password": password,
+    "total_score": 0,
+    "rounds_played": 0,
+    "wins": 0
     }
     
     with open(filename, "w") as file:
