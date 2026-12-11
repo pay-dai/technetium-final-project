@@ -4,6 +4,23 @@
 
 import time
 
+def timer_summary(time_limit, warnings_triggered):
+    """
+    Creates summary of timer results.
+
+    Args:
+        time_limit (int): Total time allowed for the round.
+        warnings_triggered (list): Warning times triggered during the round.
+
+        Returns:
+            dict: Summary of total time, warning count, and warnings.
+    """
+    return {
+        "total_time": time_limit,
+        "warning_count": len(warnings_triggered),
+        "warnings": warnings_triggered
+    }
+
 def round_timer(time_limit, warning_times, real_time=False):
     """
     Runs the time limit per round of the language guessing game.
@@ -37,10 +54,13 @@ def round_timer(time_limit, warning_times, real_time=False):
 
         time_remaining -= 1
 
+    summary = timer_summary(time_limit, warnings_triggered)
+
     return {
         "expired": True,
         "warnings_triggered": warnings_triggered,
-        "time_remaining": time_remaining
+        "time_remaining": time_remaining,
+        "summary": summary
     }
 result = round_timer(300, [60, 30, 10])
 
