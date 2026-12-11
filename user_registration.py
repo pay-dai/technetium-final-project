@@ -1,3 +1,4 @@
+#First Function - Salma Baig
 import json
 
 def load_users(filename="profiles.json"):
