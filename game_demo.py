@@ -25,6 +25,8 @@ minigames available to play after each round.""")
     correct_language = round_data["correct_language"]
     hints = round_data["hints"]
     aliases = round_data["aliases"]
+    hello = round_data["hello"]
+    hello_aliases = round_data[hello_aliases]
 
     #Evaluate the guess and prints the score.
     score = play_game(correct_language, aliases, hints)
