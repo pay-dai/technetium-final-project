@@ -33,7 +33,7 @@ minigames available to play after each round.""")
     print()
 
     #Evaluate the guess and prints the score.
-    score = play_game(correct_language, aliases)
+    score = play_game(correct_language, aliases, hints)
 
     print(f"\nFinal Score: {score}")
 
