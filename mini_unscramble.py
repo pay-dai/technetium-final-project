@@ -25,7 +25,7 @@ def unscramble(languages):
     while scrambled == language:
         random.shuffle(letters)
         scrambled = "".join(letters)
-    print("\nWelcome to Unscramble!sin")
+    print("\nWelcome to Unscramble!")
     print(f"Unscramble this language: {scrambled}")
     
     for attempt in range(1, 3):
