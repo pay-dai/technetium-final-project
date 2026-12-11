@@ -2,31 +2,29 @@
 # Second Function
 
 import random
-import re
 
 def unscramble(languages):
     select = random.choice(languages)
     language = selected["language"].lower()
 
-letters = list(language)
-random.shuffle(letters)
-scrambled = "".join(letters)
-while scrambled == language:
+    letters = list(language)
+    random.shuffle(letters)
+    scrambled = "".join(letters)
+    while scrambled == language:
         random.shuffle(letters)
         scrambled = "".join(letters)
-print("\nWelcome to Unscramble!")
- print(f"Unscramble this language: {scrambled}")
+    print("\nWelcome to Unscramble!")
+    print(f"Unscramble this language: {scrambled}")
     
-for attempt in range(1, 3):
-    guess = input("Your guess: ").strip().lower()
+    for attempt in range(1, 3):
+        guess = input("Your guess: ").strip().lower()
 
-if guess == language:
-    print("Correct! You earned 100 bonus points!")
-    return 100
+        if guess == language:
+             print("Correct! You earned 100 bonus points!")
+             return 100
 
-if attempt == 1:
-    print(f"Incorrect! Attempts left: {2 - attempt}")
-
-
-print(f"The correct answer was {language.title()}.")
+        if attempt == 1:
+            print(f"Incorrect! Attempts left: {2 - attempt}")
+   
+    print(f"The correct answer was {language.title()}.")
     return 0

@@ -1,5 +1,6 @@
 from language_hints import randomlang_hints, languages
 from evaluate_guess import play_game
+from mini_unscramble import unscramble
 
 
 def main():
@@ -27,6 +28,10 @@ minigames available to play after each round.""")
 
     #Evaluate the guess and prints the score.
     score = play_game(correct_language, aliases, hints)
+
+    if score > 0:
+     bonus = unscramble(languages)
+     score += bonus
 
     print(f"\nFinal Score: {score}")
 
