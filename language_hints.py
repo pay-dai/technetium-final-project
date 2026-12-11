@@ -11,6 +11,20 @@ with open("languages_full_sentences.json", "r", encoding="utf-8") as file:
 
 
 def randomlang_hints(languages, used_languages):
+    """
+     Randomly selects an unused language and retrieves its hints
+    and other accepted aliases.
+
+    Args:
+        languages (list): List of dictionaries containing language data.
+        used_languages (list: Languages previously selected in the game.
+
+    Raises:
+        ValueError:  If no unused languages remain.
+
+    Returns:
+        dict: The correct language, hints, and accepted aliases.
+    """
     unused = []
     for lang in languages:
         if lang["language"] not in used_languages:

@@ -4,6 +4,18 @@
 import random
 
 def unscramble(languages):
+    """
+     Selects a language, scrambles it, and gives the
+    player two attempts to unscramble it for bonus points.
+
+
+    Args:
+        languages (list): List of dictionaries containing language data.
+
+
+    Returns:
+        int: 100 points for a correct guess or 0 points otherwise.
+    """
     select = random.choice(languages)
     language = select["language"].lower()
 
@@ -13,7 +25,7 @@ def unscramble(languages):
     while scrambled == language:
         random.shuffle(letters)
         scrambled = "".join(letters)
-    print("\nWelcome to Unscramble!")
+    print("\nWelcome to Unscramble!sin")
     print(f"Unscramble this language: {scrambled}")
     
     for attempt in range(1, 3):
@@ -28,3 +40,8 @@ def unscramble(languages):
    
     print(f"The correct answer was {language.title()}.")
     return 0
+
+if __name__ == "__main__":
+    from language_hints import languages
+
+    unscramble(languages)
