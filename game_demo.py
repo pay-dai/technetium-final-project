@@ -26,14 +26,23 @@ minigames available to play after each round.""")
     hints = round_data["hints"]
     aliases = round_data["aliases"]
     hello = round_data["hello"]
-    hello_aliases = round_data[hello_aliases]
+    hello_aliases = round_data["hello_aliases"]
 
     #Evaluate the guess and prints the score.
     score = play_game(correct_language, aliases, hints)
 
     if score > 0:
-     bonus = unscramble(languages)
-     score += bonus
+      minigames = input("Would you like to play minigames? type yes or no.")
+      if minigames == "yes":
+          play = input("type '1' to play Unscramble or type '2' to play HelloGuesser!")
+          if play == "1":
+            bonus = unscramble(languages)
+            score += bonus
+          elif play == "2":
+            bonus = hello_game(correct_language, hello, hello_aliases)
+            score += bonus
+          else:
+            print("Thanks for playing!")
 
     print(f"\nFinal Score: {score}")
 
