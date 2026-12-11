@@ -5,7 +5,7 @@ import random
 
 def unscramble(languages):
     select = random.choice(languages)
-    language = selected["language"].lower()
+    language = select["language"].lower()
 
     letters = list(language)
     random.shuffle(letters)
