@@ -1,6 +1,8 @@
 from language_hints import randomlang_hints, languages
 from evaluate_guess import play_game
 from mini_unscramble import unscramble
+from user_registration import user_registration, load_users, save_users
+from user_authentification import user_authentication
 
 
 def main():
@@ -16,8 +18,6 @@ and gives you hints and three tries to correctly name it.
 If you guess correctly, you earn points and are added to the leaderboard.
 You can also create an account to track your stats, and there are
 minigames available to play after each round.""")
-
-    print("\nIn this demo, we will play one round of Lingo!\n")
 
     # Randomly select a language and its hints, prints the hints for the player.
     round_data = randomlang_hints(languages, used_languages)
