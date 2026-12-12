@@ -15,5 +15,5 @@ December 11, 2026, https://claude.ai.
 | timer_summary | Joseph Sandberg | dictionary |
 | build_leaderboard | Jason Ayala | sequence unpacking |
 | update_user_stats | Jason Ayala | Conditional expressions |
-| mini_unscrable | Daija Porter |  |
-| language_hints | Daija Porter |  |
+| mini_unscrable | Daija Porter |  | Regex and set operations
+
