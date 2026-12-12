@@ -11,3 +11,5 @@ December 11, 2026, https://claude.ai.
 | user_authentification | Salma Baig | optional parameters and/or keyword arguments & comprehensions or generator expressions |
 | play_game: | Catherine Kati Casella | use of f-strings |
 | hello_game: | Catherine Kati Casella | use of a key function (lambda) with min() & f-strings |
+| round_timer | Joseph Sandberg | optional parameters and/or keyword arguments |
+| timer_summary | Joseph Sandberg | dictionary |
