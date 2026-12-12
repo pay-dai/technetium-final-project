@@ -2,9 +2,10 @@ import json
 from language_hints import randomlang_hints, languages
 from evaluate_guess import play_game
 from mini_unscramble import unscramble
-from user_registration import user_registration, load_users, save_users
+from mini_hello import hello_game
+from user_registration import user_registration
 from user_authentification import user_authentication
-
+from leaderboard import build_leaderboard, update_user_stats
 
 def main():
   
@@ -21,10 +22,10 @@ You can also create an account to track your stats, and there are
 minigames available to play after each round.""")
   
   #Load existing user data
-  try:
+    try:
       with open("profiles.json", "r") as file:
           users = json.load(file)
-  except FileNotFoundError:
+    except FileNotFoundError:
       users = {}
 
   #Register user or authenticate
@@ -59,27 +60,68 @@ minigames available to play after each round.""")
     correct_language = round_data["correct_language"]
     hints = round_data["hints"]
     aliases = round_data["aliases"]
-    hello = round_data["hello"]
-    hello_aliases = round_data["hello_aliases"]
+    for language in languages:
+      if language["language"] == correct_language:
+        hello = language["hello"]
+        hello_aliases = language["hello_aliases"]
+        break
 
     #Evaluate the guess and prints the score.
     score = play_game(correct_language, aliases, hints)
-
-    if score > 0:
-      minigames = input("Would you like to play minigames? type yes or no.")
+    
+    won = score > 0
+    bonus = 0
+    
+    if won:
+      minigames = input("Would you like to play minigames? Type yes or no: "
+                        ).strip().lower()
       if minigames == "yes":
-          play = input("type '1' to play Unscramble or type '2' to play HelloGuesser!")
-          if play == "1":
-            bonus = unscramble(languages)
-            score += bonus
-          elif play == "2":
-            bonus = hello_game(correct_language, hello, hello_aliases)
-            score += bonus
-          else:
-            print("Thanks for playing!")
+        play = input("Type '1' to play Unscramble or " "'2' to play HelloGuesser:"
+                     )
+        if play == "1":
+          bonus = unscramble(languages)
+        elif play == "2":
+          bonus = hello_game(correct_language, hello, hello_aliases)
+    completed_rounds = [
+      {
+        "score": score,
+        "bonus_points": bonus,
+        "won": won
+      }
+    ]
+    profile = update_user_stats(
+      authenticated_user, completed_rounds, users
+    )
 
-    print(f"\nFinal Score: {score}")
-
-
+    with open("profiles.json", "w") as file:
+      json.dump(users, file, indent=4)
+    
+    print("\nFinal Score:", score + bonus)
+    print("Lifetime points:", profile["total_score"])
+    print("Games played:", profile["rounds_played"])
+    print("Wins:", profile["wins"])
+    
+    leaderboard_data = []
+    
+    for player_name in users:
+      player_profile = users[player_name]
+      
+      leaderboard_data.append({
+        "username": player_name,
+        "score": player_profile["total_score"],
+        "rounds_played": player_profile["rounds_played"]
+      })
+      
+    leaderboard = build_leaderboard(leaderboard_data)
+    
+    print("\nLeaderboard")
+    
+    for player in leaderboard:
+      print(
+        player["rank"],
+        player["username"],
+        " Points:", player["total_score"],
+        " Games played:", player["rounds_played"]
+      )
 if __name__ == "__main__":
     main()
