@@ -13,3 +13,5 @@ December 11, 2026, https://claude.ai.
 | hello_game: | Catherine Kati Casella | use of a key function (lambda) with min() & f-strings |
 | round_timer | Joseph Sandberg | optional parameters and/or keyword arguments |
 | timer_summary | Joseph Sandberg | dictionary |
+| build_leaderboard | Jason Ayala |
+| update_user_stats | Jason Ayala |
