@@ -8,7 +8,7 @@ from user_authentification import user_authentication
 from leaderboard import build_leaderboard, update_user_stats
 
 def main():
-  
+  """Implementation of word game "LINGO" by team Technetium."""
     #Stores used languages to eliminate them from the queue.
     used_languages = []
 
