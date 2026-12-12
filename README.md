@@ -6,3 +6,6 @@ December 11, 2026, https://claude.ai.
 
 
 | Method/Function | Primary Author | Techniques Demonstrated |
+
+user_registration: | Salma Baig | use of json.dumps(), json.loads(), json.dump(), or json.load() & optional parameters and/or keyword arguments
+user_authentification | Salma Baig | optional parameters and/or keyword arguments & comprehensions or generator expressions
