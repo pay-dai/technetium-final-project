@@ -1,4 +1,4 @@
-#Second Function - Salma Baig
+#Baig, Salma - Second Function
 def user_authentication(username, password, users, max_attempts=3):
     """Authenticate a user using their password or security question.
         Args:
