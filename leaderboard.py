@@ -8,7 +8,8 @@ def build_leaderboard(rounds):
     ranks higher
     
     Args:
-        rounds (list): a list of dictionaries, one per completed round
+        rounds (list): a list of dictionaries, containing player usernames,
+        scores, and rounds played.
     
     Returns:
         list: A ranked list of player dictionaries which contains "username",
@@ -23,7 +24,6 @@ def build_leaderboard(rounds):
         
         if username not in player_stats:
             player_stats[username] = {
-                "username": username,
                 "total_score": 0,
                 "rounds_played": 0
             }
@@ -32,8 +32,15 @@ def build_leaderboard(rounds):
         player_stats[username]["rounds_played"] += round_result.get(
             "rounds_played", + 1
         )
+    leaderboard = []
+    for username, stats in player_stats.items():
+        leaderboard.append({
+            "username": username,
+            "total_score": stats["total_score"],
+            "rounds_played": stats["rounds_played"]
+        })
     
-    leaderboard = sorted(player_stats.values(), key=lambda player:
+    leaderboard = sorted(leaderboard, key=lambda player:
         player["rounds_played"])
     
     leaderboard = sorted(leaderboard, key=lambda player: player["total_score"],
