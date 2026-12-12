@@ -1,15 +1,4 @@
-#First Function - Salma Baig
 import json
-
-def load_users(filename="profiles.json"):
-    """Summary: Loads existing user information from the JSON file"""
-    with open(filename, "r") as file:
-        return json.load(file)
-    
-def save_users(users, filename="profiles.json"):
-    """Summary: Saves user states to JSON file """
-    with open(filename, "w") as file:
-        json.dump(users, file, indent=4)
 
 def user_registration(username, password, users, filename= "profiles.json"):
     """ 
@@ -50,12 +39,25 @@ def user_registration(username, password, users, filename= "profiles.json"):
     while len(password) < 8:
         print("Password must be at least 8 characters.")
         password = input("Enter a new password: ")
+        
+    security_question = input("Create a security question: ")
+    while not security_question.strip():
+        print("You must enter a question.")
+        security_question = input("Create a security question: ")
+
+        
+    security_answer = input("Enter your security answer: ")
+    while not security_answer.strip():
+        print("You must enter a security answer.")
+        security_answer = input("Enter your security answer: ")
 
     users[username] = {
-    "Password": password,
-    "total_score": 0,
-    "rounds_played": 0,
-    "wins": 0
+        "Password": password,
+        "security_question": security_question,
+        "security_answer": security_answer,
+        "total_score": 0,
+        "rounds_played": 0,
+        "wins": 0
     }
     
     with open(filename, "w") as file:
@@ -64,3 +66,4 @@ def user_registration(username, password, users, filename= "profiles.json"):
     print("Account has been created!")
 
    
+
