@@ -19,6 +19,13 @@ and gives you hints and three tries to correctly name it.
 If you guess correctly, you earn points and are added to the leaderboard.
 You can also create an account to track your stats, and there are
 minigames available to play after each round.""")
+  
+  #Load existing user data
+  try:
+      with open("profiles.json", "r") as file:
+          users = json.load(file)
+  except FileNotFoundError:
+      users = {}
 
   #Register user or authenticate
     while True:
