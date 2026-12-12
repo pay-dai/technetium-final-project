@@ -1,3 +1,4 @@
+#Baig, Salma - First Function
 import json
 
 def user_registration(username, password, users, filename= "profiles.json"):
