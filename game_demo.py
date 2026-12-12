@@ -1,3 +1,4 @@
+import json
 from language_hints import randomlang_hints, languages
 from evaluate_guess import play_game
 from mini_unscramble import unscramble
@@ -19,6 +20,32 @@ If you guess correctly, you earn points and are added to the leaderboard.
 You can also create an account to track your stats, and there are
 minigames available to play after each round.""")
 
+  #Register user or authenticate
+    while True:
+        print("\n1. Create an account")
+        print("2. Log in")
+        print("3. Exit")
+        choice = input("Select an option: ")
+
+        if choice == "1":
+            username = input("Create a username: ")
+            password = input("Create a password: ")
+            user_registration(username, password, users)
+
+        elif choice == "2":
+            username = input("Enter username: ")
+            password = input("Enter password (or type 'forgot password' to answer a security question): ")
+            authenticated_user = user_authentication(username, password, users)
+            if authenticated_user is not None:
+                print(f"\nWelcome, {authenticated_user}!")
+                break
+
+        elif choice == "3":
+            print("Thanks for visiting Lingo!")
+            return
+        else:
+            print("Invalid option. Please try again!")
+          
     # Randomly select a language and its hints, prints the hints for the player.
     round_data = randomlang_hints(languages, used_languages)
 
