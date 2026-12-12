@@ -2,6 +2,7 @@
 # Second Function
 
 import random
+import re
 
 def unscramble(languages):
     """
@@ -18,6 +19,8 @@ def unscramble(languages):
     """
     names = [lang["language"].lower() for lang in languages]
     language = random.choice(names)
+    
+    clean_language = re.sub(r"[\W_]+", "", language)
 
     letters = list(language)
     random.shuffle(letters)
@@ -30,13 +33,22 @@ def unscramble(languages):
     
     for attempt in range(1, 3):
         guess = input("Your guess: ").strip().lower()
+    
+        guess = re.sub(r"[\W_]+", "", guess)
 
-        if guess == language:
+    if guess == clean_language:
              print("Correct! You earned 100 bonus points!")
              return 100
 
-        if attempt == 1:
-            print(f"Incorrect! Attempts left: {2 - attempt}")
+    if attempt == 1:
+        
+        extra = set(guess) - set(clean_language)
+        
+        if extra: 
+             print("Letters not in the answer:", extra)
+             
+             print("Incorrect! You have one attempt left.")
+
    
     print(f"The correct answer was {language.title()}.")
     return 0
