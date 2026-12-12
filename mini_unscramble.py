@@ -16,8 +16,8 @@ def unscramble(languages):
     Returns:
         int: 100 points for a correct guess or 0 points otherwise.
     """
-    select = random.choice(languages)
-    language = select["language"].lower()
+    names = [lang["language"].lower() for lang in languages]
+    language = random.choice(names)
 
     letters = list(language)
     random.shuffle(letters)
